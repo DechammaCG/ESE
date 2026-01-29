@@ -1,0 +1,613 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.8, pytest-8.4.1, pluggy-1.5.0 -- /Users/dechammacg/miniconda3/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/dechammacg/Documents/winter 2025/ESE/ESE_Assignment_Part2
+plugins: anyio-4.9.0, cov-7.0.0
+collecting ... collected 463 items / 1 error
+
+tests_manual/test_abs.py::test_abs_val PASSED                            [  0%]
+tests_manual/test_abs.py::test_abs_min_max PASSED                        [  0%]
+tests_manual/test_abs.py::test_abs_empty_lists PASSED                    [  0%]
+tests_manual/test_alternative_string_arrange.py::test_arrange_extra_left PASSED [  0%]
+tests_manual/test_alternative_string_arrange.py::test_arrange_extra_right PASSED [  1%]
+tests_manual/test_alternative_string_arrange.py::test_arrange_empty_second PASSED [  1%]
+tests_manual/test_area_under_curve.py::test_trapezoidal_linear PASSED    [  1%]
+tests_manual/test_area_under_curve.py::test_trapezoidal_constant PASSED  [  1%]
+tests_manual/test_average_mean.py::test_mean_success PASSED              [  1%]
+tests_manual/test_average_mean.py::test_mean_empty PASSED                [  2%]
+tests_manual/test_barcode_validator.py::test_check_digit_13 PASSED       [  2%]
+tests_manual/test_barcode_validator.py::test_is_valid_true PASSED        [  2%]
+tests_manual/test_barcode_validator.py::test_get_barcode_valid PASSED    [  2%]
+tests_manual/test_barcode_validator.py::test_get_barcode_error PASSED    [  3%]
+tests_manual/test_bead_sort.py::test_bead_sort_integers PASSED           [  3%]
+tests_manual/test_bead_sort.py::test_bead_sort_with_zero PASSED          [  3%]
+tests_manual/test_bead_sort.py::test_bead_sort_type_error_floats PASSED  [  3%]
+tests_manual/test_bead_sort.py::test_bead_sort_type_error_string PASSED  [  3%]
+tests_manual/test_binary_insertion_sort.py::test_binary_insertion_standard PASSED [  4%]
+tests_manual/test_binary_insertion_sort.py::test_binary_insertion_strings PASSED [  4%]
+tests_manual/test_binary_insertion_sort.py::test_binary_insertion_empty PASSED [  4%]
+tests_manual/test_binary_search.py::test_binary_search_iterative PASSED  [  4%]
+tests_manual/test_binary_search.py::test_bisect_left PASSED              [  4%]
+tests_manual/test_binary_to_decimal.py::test_bin_to_decimal_positive PASSED [  5%]
+tests_manual/test_binary_to_decimal.py::test_bin_to_decimal_negative PASSED [  5%]
+tests_manual/test_binary_to_decimal.py::test_bin_to_decimal_errors PASSED [  5%]
+tests_manual/test_bitap_string_match.py::test_bitap_standard_match PASSED [  5%]
+tests_manual/test_bitap_string_match.py::test_bitap_repeated_char PASSED [  6%]
+tests_manual/test_bitap_string_match.py::test_bitap_full_string_match PASSED [  6%]
+tests_manual/test_bitap_string_match.py::test_bitap_empty_pattern PASSED [  6%]
+tests_manual/test_bitap_string_match.py::test_bitap_single_char_end PASSED [  6%]
+tests_manual/test_bitap_string_match.py::test_bitap_no_match_long PASSED [  6%]
+tests_manual/test_bitap_string_match.py::test_bitap_no_match_short PASSED [  7%]
+tests_manual/test_bitonic_sort.py::test_bitonic_sort_ascending PASSED    [  7%]
+tests_manual/test_bitonic_sort.py::test_bitonic_sort_descending PASSED   [  7%]
+tests_manual/test_bogo_sort.py::test_bogo_sort_standard PASSED           [  7%]
+tests_manual/test_bogo_sort.py::test_bogo_sort_empty PASSED              [  7%]
+tests_manual/test_bogo_sort.py::test_bogo_sort_negatives PASSED          [  8%]
+tests_manual/test_boyer_moore_search.py::test_match_in_pattern PASSED    [  8%]
+tests_manual/test_boyer_moore_search.py::test_mismatch_in_text PASSED    [  8%]
+tests_manual/test_boyer_moore_search.py::test_bad_character_heuristic PASSED [  8%]
+tests_manual/test_bubble_sort.py::test_bubble_sort_variants[bubble_sort_iterative] PASSED [  9%]
+tests_manual/test_bubble_sort.py::test_bubble_sort_variants[bubble_sort_recursive] PASSED [  9%]
+tests_manual/test_bubble_sort.py::test_bubble_sort_empty PASSED          [  9%]
+tests_manual/test_bucket_sort.py::test_bucket_sort_mixed PASSED          [  9%]
+tests_manual/test_bucket_sort.py::test_bucket_sort_floats PASSED         [  9%]
+tests_manual/test_bucket_sort.py::test_bucket_sort_single_element PASSED [ 10%]
+tests_manual/test_bucket_sort.py::test_bucket_sort_duplicates PASSED     [ 10%]
+tests_manual/test_capitalize.py::test_capitalize_standard PASSED         [ 10%]
+tests_manual/test_capitalize.py::test_capitalize_numbers PASSED          [ 10%]
+tests_manual/test_capitalize.py::test_capitalize_empty PASSED            [ 11%]
+tests_manual/test_check_anagrams.py::test_standard_anagram PASSED        [ 11%]
+tests_manual/test_check_anagrams.py::test_anagram_with_spaces PASSED     [ 11%]
+tests_manual/test_check_anagrams.py::test_anagram_with_uneven_spaces PASSED [ 11%]
+tests_manual/test_check_anagrams.py::test_not_an_anagram PASSED          [ 11%]
+tests_manual/test_circle_sort.py::test_circle_sort_standard PASSED       [ 12%]
+tests_manual/test_circle_sort.py::test_circle_sort_empty PASSED          [ 12%]
+tests_manual/test_circle_sort.py::test_circle_sort_negatives PASSED      [ 12%]
+tests_manual/test_circle_sort.py::test_circle_sort_all_cases PASSED      [ 12%]
+tests_manual/test_cocktail_shaker_sort.py::test_cocktail_sort_mixed PASSED [ 12%]
+tests_manual/test_cocktail_shaker_sort.py::test_cocktail_sort_floats PASSED [ 13%]
+tests_manual/test_cocktail_shaker_sort.py::test_cocktail_sort_strings PASSED [ 13%]
+tests_manual/test_cocktail_shaker_sort.py::test_cocktail_sort_type_error PASSED [ 13%]
+tests_manual/test_comb_sort.py::test_comb_sort_standard PASSED           [ 13%]
+tests_manual/test_comb_sort.py::test_comb_sort_empty PASSED              [ 14%]
+tests_manual/test_comb_sort.py::test_comb_sort_large_range PASSED        [ 14%]
+tests_manual/test_count_vowels.py::test_count_vowels_basic PASSED        [ 14%]
+tests_manual/test_count_vowels.py::test_count_vowels_mixed_case PASSED   [ 14%]
+tests_manual/test_count_vowels.py::test_count_vowels_empty PASSED        [ 14%]
+tests_manual/test_count_vowels.py::test_count_vowels_invalid_input PASSED [ 15%]
+tests_manual/test_counting_sort.py::test_counting_sort_standard PASSED   [ 15%]
+tests_manual/test_counting_sort.py::test_counting_sort_negatives PASSED  [ 15%]
+tests_manual/test_counting_sort.py::test_counting_sort_string PASSED     [ 15%]
+tests_manual/test_credit_card_validator.py::test_initial_digits PASSED   [ 15%]
+tests_manual/test_credit_card_validator.py::test_luhn_logic PASSED       [ 16%]
+tests_manual/test_credit_card_validator.py::test_full_validator_workflow PASSED [ 16%]
+tests_manual/test_cycle_sort.py::test_cycle_sort_integers PASSED         [ 16%]
+tests_manual/test_cycle_sort.py::test_cycle_sort_floats PASSED           [ 16%]
+tests_manual/test_cycle_sort.py::test_cycle_sort_empty PASSED            [ 17%]
+tests_manual/test_double_linear_search.py::test_search_found_start PASSED [ 17%]
+tests_manual/test_double_linear_search.py::test_search_found_end PASSED  [ 17%]
+tests_manual/test_double_linear_search.py::test_search_found_middle PASSED [ 17%]
+tests_manual/test_double_linear_search.py::test_search_not_found PASSED  [ 17%]
+tests_manual/test_double_linear_search_recursion.py::TestDoubleLinearSearch::test_range_search PASSED [ 18%]
+tests_manual/test_double_linear_search_recursion.py::TestDoubleLinearSearch::test_found_middle PASSED [ 18%]
+tests_manual/test_double_linear_search_recursion.py::TestDoubleLinearSearch::test_not_found PASSED [ 18%]
+tests_manual/test_double_linear_search_recursion.py::TestDoubleLinearSearch::test_single_element PASSED [ 18%]
+tests_manual/test_double_linear_search_recursion.py::TestDoubleLinearSearch::test_empty PASSED [ 19%]
+tests_manual/test_double_sort.py::test_double_sort_odd_negatives PASSED  [ 19%]
+tests_manual/test_double_sort.py::test_double_sort_even_negatives PASSED [ 19%]
+tests_manual/test_double_sort.py::test_double_sort_validation PASSED     [ 19%]
+tests_manual/test_exchange_sort.py::test_exchange_sort_reverse PASSED    [ 19%]
+tests_manual/test_exchange_sort.py::test_exchange_sort_negatives PASSED  [ 20%]
+tests_manual/test_exchange_sort.py::test_exchange_sort_mixed PASSED      [ 20%]
+tests_manual/test_exponential_search.py::TestExponentialSearch::test_bin_rec_first PASSED [ 20%]
+tests_manual/test_exponential_search.py::TestExponentialSearch::test_bin_rec_last PASSED [ 20%]
+tests_manual/test_exponential_search.py::TestExponentialSearch::test_bin_rec_middle PASSED [ 20%]
+tests_manual/test_exponential_search.py::TestExponentialSearch::test_exp_first PASSED [ 21%]
+tests_manual/test_exponential_search.py::TestExponentialSearch::test_exp_last PASSED [ 21%]
+tests_manual/test_exponential_search.py::TestExponentialSearch::test_exp_middle PASSED [ 21%]
+tests_manual/test_exponential_search.py::TestExponentialSearch::test_exp_not_found PASSED [ 21%]
+tests_manual/test_external_sort.py::test_parse_memory_kilobytes PASSED   [ 22%]
+tests_manual/test_external_sort.py::test_parse_memory_megabytes PASSED   [ 22%]
+tests_manual/test_external_sort.py::test_parse_memory_bytes PASSED       [ 22%]
+tests_manual/test_factorial.py::test_factorial_standard PASSED           [ 22%]
+tests_manual/test_factorial.py::test_factorial_errors PASSED             [ 22%]
+tests_manual/test_fibonacci.py::test_fib_standard FAILED                 [ 23%]
+tests_manual/test_fibonacci.py::test_fib_errors PASSED                   [ 23%]
+tests_manual/test_greatest_common_divisor.py::test_gcd_recursive PASSED  [ 23%]
+tests_manual/test_greatest_common_divisor.py::test_gcd_iterative PASSED  [ 23%]
+tests_manual/test_heap_sort.py::test_heapify_first_pass PASSED           [ 23%]
+tests_manual/test_heap_sort.py::test_heap_sort_standard PASSED           [ 24%]
+tests_manual/test_heap_sort.py::test_heap_sort_mixed PASSED              [ 24%]
+tests_manual/test_insertion_sort.py::test_insertion_sort_standard PASSED [ 24%]
+tests_manual/test_insertion_sort.py::test_insertion_sort_empty PASSED    [ 24%]
+tests_manual/test_insertion_sort.py::test_insertion_sort_negatives PASSED [ 25%]
+tests_manual/test_insertion_sort.py::test_insertion_sort_strings PASSED  [ 25%]
+tests_manual/test_interpolation_search.py::TestInterpolationSearch::test_ite_found_low PASSED [ 25%]
+tests_manual/test_interpolation_search.py::TestInterpolationSearch::test_ite_found_high PASSED [ 25%]
+tests_manual/test_interpolation_search.py::TestInterpolationSearch::test_ite_not_found_high PASSED [ 25%]
+tests_manual/test_interpolation_search.py::TestInterpolationSearch::test_ite_empty PASSED [ 26%]
+tests_manual/test_interpolation_search.py::TestInterpolationSearch::test_ite_single PASSED [ 26%]
+tests_manual/test_interpolation_search.py::TestInterpolationSearch::test_ite_not_found_low PASSED [ 26%]
+tests_manual/test_interpolation_search.py::TestInterpolationSearch::test_rec_found_first PASSED [ 26%]
+tests_manual/test_interpolation_search.py::TestInterpolationSearch::test_rec_found_last PASSED [ 26%]
+tests_manual/test_interpolation_search.py::TestInterpolationSearch::test_rec_found_middle PASSED [ 27%]
+tests_manual/test_interpolation_search.py::TestInterpolationSearch::test_rec_not_found_large PASSED [ 27%]
+tests_manual/test_interpolation_search.py::TestInterpolationSearch::test_rec_duplicate_not_found PASSED [ 27%]
+tests_manual/test_intro_sort.py::test_intro_sort_standard PASSED         [ 27%]
+tests_manual/test_intro_sort.py::test_intro_sort_negatives PASSED        [ 28%]
+tests_manual/test_intro_sort.py::test_intro_sort_empty PASSED            [ 28%]
+tests_manual/test_intro_sort.py::test_intro_sort_floats PASSED           [ 28%]
+tests_manual/test_intro_sort.py::test_intro_sort_strings PASSED          [ 28%]
+tests_manual/test_is_isogram.py::test_isogram_true PASSED                [ 28%]
+tests_manual/test_is_isogram.py::test_isogram_false PASSED               [ 29%]
+tests_manual/test_is_isogram.py::test_isogram_invalid_input PASSED       [ 29%]
+tests_manual/test_is_palindrome.py::test_is_palindrome_linked_list PASSED [ 29%]
+tests_manual/test_is_palindrome.py::test_is_palindrome_dict PASSED       [ 29%]
+tests_manual/test_is_valid_email_address.py::test_valid_emails PASSED    [ 30%]
+tests_manual/test_is_valid_email_address.py::test_invalid_symbol_count PASSED [ 30%]
+tests_manual/test_is_valid_email_address.py::test_invalid_local_and_domain_chars FAILED [ 30%]
+tests_manual/test_is_valid_email_address.py::test_dot_placement_rules PASSED [ 30%]
+tests_manual/test_is_valid_email_address.py::test_length_constraints PASSED [ 30%]
+tests_manual/test_iterating_through_submasks.py::TestSubmasksDoctests::test_case_15 PASSED [ 31%]
+tests_manual/test_iterating_through_submasks.py::TestSubmasksDoctests::test_case_13 PASSED [ 31%]
+tests_manual/test_iterating_through_submasks.py::TestSubmasksDoctests::test_case_negative PASSED [ 31%]
+tests_manual/test_iterating_through_submasks.py::TestSubmasksDoctests::test_case_zero PASSED [ 31%]
+tests_manual/test_iterative_merge_sort.py::test_iter_merge_sort_standard PASSED [ 31%]
+tests_manual/test_iterative_merge_sort.py::test_iter_merge_sort_strings PASSED [ 32%]
+tests_manual/test_iterative_merge_sort.py::test_iter_merge_sort_floats PASSED [ 32%]
+tests_manual/test_iterative_merge_sort.py::test_iter_merge_sort_negatives PASSED [ 32%]
+tests_manual/test_jump_search.py::TestJumpSearch::test_found_middle PASSED [ 32%]
+tests_manual/test_jump_search.py::TestJumpSearch::test_found_negative PASSED [ 33%]
+tests_manual/test_jump_search.py::TestJumpSearch::test_not_found PASSED  [ 33%]
+tests_manual/test_jump_search.py::TestJumpSearch::test_long_list PASSED  [ 33%]
+tests_manual/test_jump_search.py::TestJumpSearch::test_strings PASSED    [ 33%]
+tests_manual/test_largest_divisible_subset.py::TestLargestDivisibleSubset::test_mixed_sequence PASSED [ 33%]
+tests_manual/test_largest_divisible_subset.py::TestLargestDivisibleSubset::test_small_sequence PASSED [ 34%]
+tests_manual/test_largest_divisible_subset.py::TestLargestDivisibleSubset::test_negative_numbers PASSED [ 34%]
+tests_manual/test_largest_divisible_subset.py::TestLargestDivisibleSubset::test_power_of_two PASSED [ 34%]
+tests_manual/test_largest_divisible_subset.py::TestLargestDivisibleSubset::test_tuple_input PASSED [ 34%]
+tests_manual/test_largest_divisible_subset.py::TestLargestDivisibleSubset::test_all_ones PASSED [ 34%]
+tests_manual/test_largest_divisible_subset.py::TestLargestDivisibleSubset::test_all_zeros PASSED [ 35%]
+tests_manual/test_largest_divisible_subset.py::TestLargestDivisibleSubset::test_all_negative_ones PASSED [ 35%]
+tests_manual/test_largest_divisible_subset.py::TestLargestDivisibleSubset::test_empty_list PASSED [ 35%]
+tests_manual/test_linear_search.py::test_linear_search PASSED            [ 35%]
+tests_manual/test_linear_search.py::test_recursive_linear_search PASSED  [ 36%]
+tests_manual/test_linked_queue.py::test_queue_operations PASSED          [ 36%]
+tests_manual/test_linked_queue.py::test_queue_empty_error PASSED         [ 36%]
+tests_manual/test_longest_common_subsequence.py::TestLongestCommonSubsequence::test_programming_gaming PASSED [ 36%]
+tests_manual/test_longest_common_subsequence.py::TestLongestCommonSubsequence::test_physics_smartphone PASSED [ 36%]
+tests_manual/test_longest_common_subsequence.py::TestLongestCommonSubsequence::test_computer_food PASSED [ 37%]
+tests_manual/test_longest_common_subsequence.py::TestLongestCommonSubsequence::test_empty_string_y PASSED [ 37%]
+tests_manual/test_longest_common_subsequence.py::TestLongestCommonSubsequence::test_empty_string_x PASSED [ 37%]
+tests_manual/test_longest_common_subsequence.py::TestLongestCommonSubsequence::test_both_empty PASSED [ 37%]
+tests_manual/test_longest_common_subsequence.py::TestLongestCommonSubsequence::test_no_common PASSED [ 38%]
+tests_manual/test_longest_common_subsequence.py::TestLongestCommonSubsequence::test_identical PASSED [ 38%]
+tests_manual/test_longest_common_subsequence.py::TestLongestCommonSubsequence::test_single_char_match PASSED [ 38%]
+tests_manual/test_longest_common_subsequence.py::TestLongestCommonSubsequence::test_single_char_no_match PASSED [ 38%]
+tests_manual/test_longest_common_subsequence.py::TestLongestCommonSubsequence::test_interleaved PASSED [ 38%]
+tests_manual/test_longest_common_subsequence.py::TestLongestCommonSubsequence::test_no_repeated PASSED [ 39%]
+tests_manual/test_longest_increasing_subsequence.py::TestLongestIncreasingSubsequence::test_case_1 PASSED [ 39%]
+tests_manual/test_longest_increasing_subsequence.py::TestLongestIncreasingSubsequence::test_case_2 PASSED [ 39%]
+tests_manual/test_longest_increasing_subsequence.py::TestLongestIncreasingSubsequence::test_case_3 PASSED [ 39%]
+tests_manual/test_longest_increasing_subsequence.py::TestLongestIncreasingSubsequence::test_case_4 PASSED [ 39%]
+tests_manual/test_longest_increasing_subsequence.py::TestLongestIncreasingSubsequence::test_case_5 PASSED [ 40%]
+tests_manual/test_longest_increasing_subsequence.py::TestLongestIncreasingSubsequence::test_case_empty PASSED [ 40%]
+tests_manual/test_longest_increasing_subsequence_iterative.py::TestLISDoctests::test_case_standard PASSED [ 40%]
+tests_manual/test_longest_increasing_subsequence_iterative.py::TestLISDoctests::test_case_mixed PASSED [ 40%]
+tests_manual/test_longest_increasing_subsequence_iterative.py::TestLISDoctests::test_case_duplicates PASSED [ 41%]
+tests_manual/test_longest_increasing_subsequence_iterative.py::TestLISDoctests::test_case_ascending PASSED [ 41%]
+tests_manual/test_longest_increasing_subsequence_iterative.py::TestLISDoctests::test_case_identical PASSED [ 41%]
+tests_manual/test_longest_increasing_subsequence_iterative.py::TestLISDoctests::test_case_empty PASSED [ 41%]
+tests_manual/test_matrix_chain_multiplication.py::TestMatrixChainMultiplicationDoctests::test_case_1 PASSED [ 41%]
+tests_manual/test_matrix_chain_multiplication.py::TestMatrixChainMultiplicationDoctests::test_case_single PASSED [ 42%]
+tests_manual/test_matrix_chain_multiplication.py::TestMatrixChainMultiplicationDoctests::test_case_pair PASSED [ 42%]
+tests_manual/test_matrix_chain_multiplication.py::TestMatrixChainMultiplicationDoctests::test_case_three PASSED [ 42%]
+tests_manual/test_matrix_chain_multiplication.py::TestMatrixChainMultiplicationDoctests::test_case_range PASSED [ 42%]
+tests_manual/test_matrix_chain_order.py::TestMatrixChainOrderDoctests::test_case_simple_chain PASSED [ 42%]
+tests_manual/test_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_all_positive PASSED [ 43%]
+tests_manual/test_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_zeros PASSED [ 43%]
+tests_manual/test_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_floats PASSED [ 43%]
+tests_manual/test_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_positive_with_negative PASSED [ 43%]
+tests_manual/test_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_standard_kadane PASSED [ 44%]
+tests_manual/test_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_mixed PASSED [ 44%]
+tests_manual/test_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_all_negative PASSED [ 44%]
+tests_manual/test_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_all_negative_allow_empty PASSED [ 44%]
+tests_manual/test_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_empty_list PASSED [ 44%]
+tests_manual/test_median_of_medians.py::TestMedianOfMedians::test_m5_case_1 PASSED [ 45%]
+tests_manual/test_median_of_medians.py::TestMedianOfMedians::test_m5_case_2 PASSED [ 45%]
+tests_manual/test_median_of_medians.py::TestMedianOfMedians::test_m5_case_3 PASSED [ 45%]
+tests_manual/test_median_of_medians.py::TestMedianOfMedians::test_m5_case_4 PASSED [ 45%]
+tests_manual/test_median_of_medians.py::TestMedianOfMedians::test_mom_case_1 PASSED [ 46%]
+tests_manual/test_median_of_medians.py::TestMedianOfMedians::test_qs_case_1 PASSED [ 46%]
+tests_manual/test_median_of_medians.py::TestMedianOfMedians::test_qs_case_2 PASSED [ 46%]
+tests_manual/test_median_of_medians.py::TestMedianOfMedians::test_qs_case_3 PASSED [ 46%]
+tests_manual/test_median_of_medians.py::TestMedianOfMedians::test_qs_case_4 PASSED [ 46%]
+tests_manual/test_merge_insertion_sort.py::test_merge_insertion_standard PASSED [ 47%]
+tests_manual/test_merge_insertion_sort.py::test_merge_insertion_single PASSED [ 47%]
+tests_manual/test_merge_insertion_sort.py::test_merge_insertion_negative PASSED [ 47%]
+tests_manual/test_merge_sort.py::test_merge_sort_standard PASSED         [ 47%]
+tests_manual/test_merge_sort.py::test_merge_sort_empty PASSED            [ 47%]
+tests_manual/test_merge_sort.py::test_merge_sort_negatives PASSED        [ 48%]
+tests_manual/test_minimum_cost_path.py::TestMinimumCostPathDoctests::test_case_small_matrix PASSED [ 48%]
+tests_manual/test_minimum_cost_path.py::TestMinimumCostPathDoctests::test_case_square_matrix PASSED [ 48%]
+tests_manual/test_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_standard PASSED [ 48%]
+tests_manual/test_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_negatives PASSED [ 49%]
+tests_manual/test_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_no_solution PASSED [ 49%]
+tests_manual/test_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_target_ten PASSED [ 49%]
+tests_manual/test_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_single_element_match PASSED [ 49%]
+tests_manual/test_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_empty_zero_target PASSED [ 49%]
+tests_manual/test_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_non_empty_zero_target PASSED [ 50%]
+tests_manual/test_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_large_values PASSED [ 50%]
+tests_manual/test_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_late_match PASSED [ 50%]
+tests_manual/test_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_empty_positive_target PASSED [ 50%]
+tests_manual/test_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_small_list PASSED [ 50%]
+tests_manual/test_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_negative_target_empty PASSED [ 51%]
+tests_manual/test_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_negative_target_list PASSED [ 51%]
+tests_manual/test_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_none_input PASSED [ 51%]
+tests_manual/test_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_invalid_type PASSED [ 51%]
+tests_manual/test_minimum_squares_to_represent_a_number.py::TestMinimumSquaresDoctests::test_case_25 PASSED [ 52%]
+tests_manual/test_minimum_squares_to_represent_a_number.py::TestMinimumSquaresDoctests::test_case_37 PASSED [ 52%]
+tests_manual/test_minimum_squares_to_represent_a_number.py::TestMinimumSquaresDoctests::test_case_21 PASSED [ 52%]
+tests_manual/test_minimum_squares_to_represent_a_number.py::TestMinimumSquaresDoctests::test_case_58 PASSED [ 52%]
+tests_manual/test_minimum_squares_to_represent_a_number.py::TestMinimumSquaresDoctests::test_case_negative_one PASSED [ 52%]
+tests_manual/test_minimum_squares_to_represent_a_number.py::TestMinimumSquaresDoctests::test_case_zero PASSED [ 53%]
+tests_manual/test_minimum_squares_to_represent_a_number.py::TestMinimumSquaresDoctests::test_case_float_input PASSED [ 53%]
+tests_manual/test_msd_radix_sort.py::test_msd_radix_sort_standard PASSED [ 53%]
+tests_manual/test_msd_radix_sort.py::test_msd_radix_sort_empty PASSED    [ 53%]
+tests_manual/test_msd_radix_sort.py::test_msd_radix_sort_duplicates PASSED [ 53%]
+tests_manual/test_msd_radix_sort.py::test_msd_radix_sort_large PASSED    [ 54%]
+tests_manual/test_msd_radix_sort.py::test_msd_radix_sort_value_error PASSED [ 54%]
+tests_manual/test_msd_radix_sort.py::test_msd_radix_inplace PASSED       [ 54%]
+tests_manual/test_naive_string_search.py::test_naive_multiple_occurrences PASSED [ 54%]
+tests_manual/test_naive_string_search.py::test_naive_pattern_longer_than_string PASSED [ 55%]
+tests_manual/test_naive_string_search.py::test_naive_empty_string PASSED [ 55%]
+tests_manual/test_naive_string_search.py::test_naive_exact_match PASSED  [ 55%]
+tests_manual/test_naive_string_search.py::test_naive_match_at_end PASSED [ 55%]
+tests_manual/test_natural_sort.py::test_natural_sort_measurements PASSED [ 55%]
+tests_manual/test_natural_sort.py::test_natural_sort_mixed_case PASSED   [ 56%]
+tests_manual/test_odd_even_sort.py::test_odd_even_sort_standard PASSED   [ 56%]
+tests_manual/test_odd_even_sort.py::test_odd_even_sort_empty PASSED      [ 56%]
+tests_manual/test_odd_even_sort.py::test_odd_even_sort_negatives PASSED  [ 56%]
+tests_manual/test_odd_even_sort.py::test_odd_even_sort_already_sorted PASSED [ 57%]
+tests_manual/test_odd_even_transposition_single_threaded.py::test_transposition_single_reverse PASSED [ 57%]
+tests_manual/test_odd_even_transposition_single_threaded.py::test_transposition_single_mixed PASSED [ 57%]
+tests_manual/test_odd_even_transposition_single_threaded.py::test_transposition_single_floats PASSED [ 57%]
+tests_manual/test_palindrome.py::test_palindrome_standard[MALAYALAM-True] PASSED [ 57%]
+tests_manual/test_palindrome.py::test_palindrome_standard[String-False] PASSED [ 58%]
+tests_manual/test_palindrome.py::test_palindrome_standard[rotor-True] PASSED [ 58%]
+tests_manual/test_palindrome.py::test_palindrome_standard[level-True] PASSED [ 58%]
+tests_manual/test_palindrome.py::test_palindrome_standard[A-True] PASSED [ 58%]
+tests_manual/test_palindrome.py::test_palindrome_standard[BB-True] PASSED [ 58%]
+tests_manual/test_palindrome.py::test_palindrome_standard[ABC-False] PASSED [ 59%]
+tests_manual/test_palindrome.py::test_palindrome_standard[amanaplanacanalpanama-True] PASSED [ 59%]
+tests_manual/test_palindrome.py::test_palindrome_standard[abcdba-False] PASSED [ 59%]
+tests_manual/test_palindrome.py::test_palindrome_standard[AB-False] PASSED [ 59%]
+tests_manual/test_palindrome.py::test_palindrome_recursive[MALAYALAM-True] PASSED [ 60%]
+tests_manual/test_palindrome.py::test_palindrome_recursive[String-False] PASSED [ 60%]
+tests_manual/test_palindrome.py::test_palindrome_recursive[rotor-True] PASSED [ 60%]
+tests_manual/test_palindrome.py::test_palindrome_recursive[level-True] PASSED [ 60%]
+tests_manual/test_palindrome.py::test_palindrome_recursive[A-True] PASSED [ 60%]
+tests_manual/test_palindrome.py::test_palindrome_recursive[BB-True] PASSED [ 61%]
+tests_manual/test_palindrome.py::test_palindrome_recursive[ABC-False] PASSED [ 61%]
+tests_manual/test_palindrome.py::test_palindrome_recursive[amanaplanacanalpanama-True] PASSED [ 61%]
+tests_manual/test_palindrome.py::test_palindrome_recursive[abcdba-False] PASSED [ 61%]
+tests_manual/test_palindrome.py::test_palindrome_recursive[AB-False] PASSED [ 61%]
+tests_manual/test_palindrome.py::test_palindrome_slice[MALAYALAM-True] PASSED [ 62%]
+tests_manual/test_palindrome.py::test_palindrome_slice[String-False] PASSED [ 62%]
+tests_manual/test_palindrome.py::test_palindrome_slice[rotor-True] PASSED [ 62%]
+tests_manual/test_palindrome.py::test_palindrome_slice[level-True] PASSED [ 62%]
+tests_manual/test_palindrome.py::test_palindrome_slice[A-True] PASSED    [ 63%]
+tests_manual/test_palindrome.py::test_palindrome_slice[BB-True] PASSED   [ 63%]
+tests_manual/test_palindrome.py::test_palindrome_slice[ABC-False] PASSED [ 63%]
+tests_manual/test_palindrome.py::test_palindrome_slice[amanaplanacanalpanama-True] PASSED [ 63%]
+tests_manual/test_palindrome.py::test_palindrome_slice[abcdba-False] PASSED [ 63%]
+tests_manual/test_palindrome.py::test_palindrome_slice[AB-False] PASSED  [ 64%]
+tests_manual/test_palindrome.py::test_palindrome_traversal[MALAYALAM-True] PASSED [ 64%]
+tests_manual/test_palindrome.py::test_palindrome_traversal[String-False] PASSED [ 64%]
+tests_manual/test_palindrome.py::test_palindrome_traversal[rotor-True] PASSED [ 64%]
+tests_manual/test_palindrome.py::test_palindrome_traversal[level-True] PASSED [ 65%]
+tests_manual/test_palindrome.py::test_palindrome_traversal[A-True] PASSED [ 65%]
+tests_manual/test_palindrome.py::test_palindrome_traversal[BB-True] PASSED [ 65%]
+tests_manual/test_palindrome.py::test_palindrome_traversal[ABC-False] PASSED [ 65%]
+tests_manual/test_palindrome.py::test_palindrome_traversal[amanaplanacanalpanama-True] PASSED [ 65%]
+tests_manual/test_palindrome.py::test_palindrome_traversal[abcdba-False] PASSED [ 66%]
+tests_manual/test_palindrome.py::test_palindrome_traversal[AB-False] PASSED [ 66%]
+tests_manual/test_pancake_sort.py::test_pancake_sort_standard PASSED     [ 66%]
+tests_manual/test_pancake_sort.py::test_pancake_sort_empty PASSED        [ 66%]
+tests_manual/test_pancake_sort.py::test_pancake_sort_negative PASSED     [ 66%]
+tests_manual/test_patience_sort.py::test_patience_standard PASSED        [ 67%]
+tests_manual/test_patience_sort.py::test_patience_empty PASSED           [ 67%]
+tests_manual/test_patience_sort.py::test_patience_negatives PASSED       [ 67%]
+tests_manual/test_pigeon_sort.py::test_pigeon_standard PASSED            [ 67%]
+tests_manual/test_pigeon_sort.py::test_pigeon_empty PASSED               [ 68%]
+tests_manual/test_pigeon_sort.py::test_pigeon_negative_range PASSED      [ 68%]
+tests_manual/test_prime_numbers.py::test_primes_generators PASSED        [ 68%]
+tests_manual/test_prime_numbers.py::test_primes_empty_cases PASSED       [ 68%]
+tests_manual/test_quick_sort.py::test_quick_sort_standard PASSED         [ 68%]
+tests_manual/test_quick_sort.py::test_quick_sort_empty PASSED            [ 69%]
+tests_manual/test_quick_sort.py::test_quick_sort_negatives PASSED        [ 69%]
+tests_manual/test_radix_sort.py::test_radix_basic PASSED                 [ 69%]
+tests_manual/test_radix_sort.py::test_radix_range PASSED                 [ 69%]
+tests_manual/test_radix_sort.py::test_radix_reversed_range PASSED        [ 69%]
+tests_manual/test_radix_sort.py::test_radix_powers_of_ten PASSED         [ 70%]
+tests_manual/test_range_sum_query.py::TestRangeSumQuery::test_standard_queries PASSED [ 70%]
+tests_manual/test_recursive_insertion_sort.py::test_rec_insertion_duplicates PASSED [ 70%]
+tests_manual/test_recursive_insertion_sort.py::test_rec_insertion_negative PASSED [ 70%]
+tests_manual/test_recursive_insertion_sort.py::test_rec_insertion_single PASSED [ 71%]
+tests_manual/test_recursive_insertion_sort.py::test_insert_next_basic PASSED [ 71%]
+tests_manual/test_recursive_insertion_sort.py::test_insert_next_no_change PASSED [ 71%]
+tests_manual/test_recursive_insertion_sort.py::test_insert_next_empty PASSED [ 71%]
+tests_manual/test_recursive_mergesort_array.py::test_merge_descending PASSED [ 71%]
+tests_manual/test_recursive_mergesort_array.py::test_merge_ascending PASSED [ 72%]
+tests_manual/test_recursive_mergesort_array.py::test_merge_mixed PASSED  [ 72%]
+tests_manual/test_recursive_mergesort_array.py::test_merge_single PASSED [ 72%]
+tests_manual/test_recursive_mergesort_array.py::test_merge_empty PASSED  [ 72%]
+tests_manual/test_recursive_quick_sort.py::test_recursive_quick_sort_integers PASSED [ 73%]
+tests_manual/test_recursive_quick_sort.py::test_recursive_quick_sort_floats PASSED [ 73%]
+tests_manual/test_recursive_quick_sort.py::test_recursive_quick_sort_string PASSED [ 73%]
+tests_manual/test_regex_match.py::TestRegexMatch::test_recursive_dot PASSED [ 73%]
+tests_manual/test_regex_match.py::TestRegexMatch::test_recursive_star_complex PASSED [ 73%]
+tests_manual/test_regex_match.py::TestRegexMatch::test_recursive_star_end PASSED [ 74%]
+tests_manual/test_regex_match.py::TestRegexMatch::test_recursive_mismatch PASSED [ 74%]
+tests_manual/test_regex_match.py::TestRegexMatch::test_recursive_dot_star PASSED [ 74%]
+tests_manual/test_regex_match.py::TestRegexMatch::test_dp_dot PASSED     [ 74%]
+tests_manual/test_regex_match.py::TestRegexMatch::test_dp_star_complex PASSED [ 74%]
+tests_manual/test_regex_match.py::TestRegexMatch::test_dp_star_end PASSED [ 75%]
+tests_manual/test_regex_match.py::TestRegexMatch::test_dp_mismatch PASSED [ 75%]
+tests_manual/test_regex_match.py::TestRegexMatch::test_dp_dot_star PASSED [ 75%]
+tests_manual/test_remove_duplicate.py::test_remove_duplicate_standard PASSED [ 75%]
+tests_manual/test_remove_duplicate.py::test_remove_duplicate_extra_spaces PASSED [ 76%]
+tests_manual/test_reverse_letters.py::test_reverse_with_length_threshold PASSED [ 76%]
+tests_manual/test_reverse_letters.py::test_reverse_with_short_threshold PASSED [ 76%]
+tests_manual/test_reverse_letters.py::test_reverse_all_numbers PASSED    [ 76%]
+tests_manual/test_reverse_letters.py::test_reverse_single_word_palindrome PASSED [ 76%]
+tests_manual/test_reverse_words.py::test_reverse_words_standard PASSED   [ 77%]
+tests_manual/test_reverse_words.py::test_reverse_words_multiple_spaces PASSED [ 77%]
+tests_manual/test_selection_sort.py::test_selection_standard PASSED      [ 77%]
+tests_manual/test_selection_sort.py::test_selection_empty PASSED         [ 77%]
+tests_manual/test_selection_sort.py::test_selection_negative PASSED      [ 77%]
+tests_manual/test_sentinel_linear_search.py::TestSentinelLinearSearch::test_search_first PASSED [ 78%]
+tests_manual/test_sentinel_linear_search.py::TestSentinelLinearSearch::test_search_last PASSED [ 78%]
+tests_manual/test_sentinel_linear_search.py::TestSentinelLinearSearch::test_search_middle PASSED [ 78%]
+tests_manual/test_sentinel_linear_search.py::TestSentinelLinearSearch::test_search_not_found PASSED [ 78%]
+tests_manual/test_shell_sort.py::test_shell_pure_standard PASSED         [ 79%]
+tests_manual/test_shell_sort.py::test_shell_pure_empty PASSED            [ 79%]
+tests_manual/test_shell_sort.py::test_shell_pure_negative PASSED         [ 79%]
+tests_manual/test_shrink_shell_sort.py::test_shrink_shell_basic PASSED   [ 79%]
+tests_manual/test_shrink_shell_sort.py::test_shrink_shell_empty PASSED   [ 79%]
+tests_manual/test_shrink_shell_sort.py::test_shrink_shell_single PASSED  [ 80%]
+tests_manual/test_slowsort.py::test_slowsort_standard PASSED             [ 80%]
+tests_manual/test_slowsort.py::test_slowsort_empty PASSED                [ 80%]
+tests_manual/test_slowsort.py::test_slowsort_single PASSED               [ 80%]
+tests_manual/test_slowsort.py::test_slowsort_already_sorted PASSED       [ 80%]
+tests_manual/test_slowsort.py::test_slowsort_reverse PASSED              [ 81%]
+tests_manual/test_slowsort.py::test_slowsort_partial_range PASSED        [ 81%]
+tests_manual/test_snake_case_to_camel_pascal_case.py::test_snake_to_camel_standard PASSED [ 81%]
+tests_manual/test_snake_case_to_camel_pascal_case.py::test_snake_to_pascal PASSED [ 81%]
+tests_manual/test_snake_case_to_camel_pascal_case.py::test_snake_with_numbers PASSED [ 82%]
+tests_manual/test_snake_case_to_camel_pascal_case.py::test_invalid_input_type_error PASSED [ 82%]
+tests_manual/test_snake_case_to_camel_pascal_case.py::test_invalid_boolean_parameter_error PASSED [ 82%]
+tests_manual/test_split.py::test_split_custom_separator PASSED           [ 82%]
+tests_manual/test_split.py::test_split_default_space PASSED              [ 82%]
+tests_manual/test_split.py::test_split_dates PASSED                      [ 83%]
+tests_manual/test_split.py::test_split_time PASSED                       [ 83%]
+tests_manual/test_split.py::test_split_consecutive_separators PASSED     [ 83%]
+tests_manual/test_square_root.py::test_square_root_positive_integers PASSED [ 83%]
+tests_manual/test_square_root.py::test_square_root_floating_point PASSED [ 84%]
+tests_manual/test_square_root.py::test_square_root_large_range_accuracy PASSED [ 84%]
+tests_manual/test_square_root.py::test_square_root_negative_input_error PASSED [ 84%]
+tests_manual/test_stack.py::test_stack_push_pop PASSED                   [ 84%]
+tests_manual/test_stack.py::test_stack_errors PASSED                     [ 84%]
+tests_manual/test_stalin_sort.py::test_stalin_unordered PASSED           [ 85%]
+tests_manual/test_stalin_sort.py::test_stalin_ordered PASSED             [ 85%]
+tests_manual/test_stalin_sort.py::test_stalin_duplicates PASSED          [ 85%]
+tests_manual/test_stalin_sort.py::test_stalin_drop_end PASSED            [ 85%]
+tests_manual/test_stalin_sort.py::test_stalin_drop_most PASSED           [ 85%]
+tests_manual/test_stalin_sort.py::test_stalin_reverse PASSED             [ 86%]
+tests_manual/test_strand_sort.py::test_strand_ascending PASSED           [ 86%]
+tests_manual/test_strand_sort.py::test_strand_descending PASSED          [ 86%]
+tests_manual/test_temperature_conversions.py::test_celsius_conversions PASSED [ 86%]
+tests_manual/test_temperature_conversions.py::test_reaumur_conversions PASSED [ 87%]
+tests_manual/test_temperature_conversions.py::test_conversion_errors PASSED [ 87%]
+tests_manual/test_ternary_search.py::TestTernarySearch::test_lin_search_found PASSED [ 87%]
+tests_manual/test_ternary_search.py::TestTernarySearch::test_lin_search_not_found_range PASSED [ 87%]
+tests_manual/test_ternary_search.py::TestTernarySearch::test_lin_search_negative PASSED [ 87%]
+tests_manual/test_ternary_search.py::TestTernarySearch::test_lin_search_single PASSED [ 88%]
+tests_manual/test_ternary_search.py::TestTernarySearch::test_ite_found_middle PASSED [ 88%]
+tests_manual/test_ternary_search.py::TestTernarySearch::test_ite_not_found PASSED [ 88%]
+tests_manual/test_ternary_search.py::TestTernarySearch::test_ite_empty PASSED [ 88%]
+tests_manual/test_ternary_search.py::TestTernarySearch::test_rec_found PASSED [ 88%]
+tests_manual/test_ternary_search.py::TestTernarySearch::test_rec_not_found PASSED [ 89%]
+tests_manual/test_ternary_search.py::TestTernarySearch::test_rec_empty PASSED [ 89%]
+tests_manual/test_ternary_search.py::TestTernarySearch::test_rec_floats PASSED [ 89%]
+tests_manual/test_tree_sort.py::test_tree_empty PASSED                   [ 89%]
+tests_manual/test_tree_sort.py::test_tree_single PASSED                  [ 90%]
+tests_manual/test_tree_sort.py::test_tree_two_elements PASSED            [ 90%]
+tests_manual/test_tree_sort.py::test_tree_list_input PASSED              [ 90%]
+tests_manual/test_tree_sort.py::test_tree_mixed_negatives PASSED         [ 90%]
+tests_manual/test_upper.py::test_upper_lowercase PASSED                  [ 90%]
+tests_manual/test_upper.py::test_upper_mixed_case PASSED                 [ 91%]
+tests_manual/test_upper.py::test_upper_already_upper PASSED              [ 91%]
+tests_manual/test_upper.py::test_upper_with_symbols PASSED               [ 91%]
+tests_manual/test_vigenere_cipher.py::test_vigenere_encryption PASSED    [ 91%]
+tests_manual/test_vigenere_cipher.py::test_vigenere_decryption PASSED    [ 92%]
+tests_manual/test_wave_string.py::test_wave_cat PASSED                   [ 92%]
+tests_manual/test_wave_string.py::test_wave_one PASSED                   [ 92%]
+tests_manual/test_wave_string.py::test_wave_book PASSED                  [ 92%]
+tests_manual/test_wiggle_sort.py::test_wiggle_standard PASSED            [ 92%]
+tests_manual/test_wiggle_sort.py::test_wiggle_empty PASSED               [ 93%]
+tests_manual/test_wiggle_sort.py::test_wiggle_negative_integers PASSED   [ 93%]
+tests_manual/test_wiggle_sort.py::test_wiggle_floats PASSED              [ 93%]
+tests_manual/test_wildcard_matching.py::TestWildcardMatching::test_empty_both PASSED [ 93%]
+tests_manual/test_wildcard_matching.py::TestWildcardMatching::test_mismatch_length PASSED [ 93%]
+tests_manual/test_wildcard_matching.py::TestWildcardMatching::test_exact_match PASSED [ 94%]
+tests_manual/test_wildcard_matching.py::TestWildcardMatching::test_star_at_start PASSED [ 94%]
+tests_manual/test_wildcard_matching.py::TestWildcardMatching::test_star_at_end PASSED [ 94%]
+tests_manual/test_wildcard_matching.py::TestWildcardMatching::test_wrapped_star PASSED [ 94%]
+tests_manual/test_wildcard_matching.py::TestWildcardMatching::test_question_marks PASSED [ 95%]
+tests_manual/test_wildcard_matching.py::TestWildcardMatching::test_star_question_mix PASSED [ 95%]
+tests_manual/test_wildcard_matching.py::TestWildcardMatching::test_mismatch_with_star PASSED [ 95%]
+tests_manual/test_wildcard_matching.py::TestWildcardMatching::test_mismatch_with_star_question PASSED [ 95%]
+tests_manual/test_wildcard_matching.py::TestWildcardMatching::test_complex_false PASSED [ 95%]
+tests_manual/test_wildcard_matching.py::TestWildcardMatching::test_complex_true PASSED [ 96%]
+tests_manual/test_wildcard_matching.py::TestWildcardMatching::test_single_star_match PASSED [ 96%]
+tests_manual/test_wildcard_pattern_matching.py::test_match_star_pattern PASSED [ 96%]
+tests_manual/test_wildcard_pattern_matching.py::test_match_invalid_star_start PASSED [ 96%]
+tests_manual/test_wildcard_pattern_matching.py::test_match_length_mismatch PASSED [ 96%]
+tests_manual/test_wildcard_pattern_matching.py::test_match_dot_wildcard PASSED [ 97%]
+tests_manual/test_wildcard_pattern_matching.py::test_match_partial_star PASSED [ 97%]
+tests_manual/test_wildcard_pattern_matching.py::test_match_global_wildcard PASSED [ 97%]
+tests_manual/test_wildcard_pattern_matching.py::test_match_char_mismatch PASSED [ 97%]
+tests_manual/test_wildcard_pattern_matching.py::test_match_empty_string_pattern_chars PASSED [ 98%]
+tests_manual/test_wildcard_pattern_matching.py::test_match_char_empty_pattern PASSED [ 98%]
+tests_manual/test_wildcard_pattern_matching.py::test_match_both_empty PASSED [ 98%]
+tests_manual/test_word_occurrence.py::test_word_occurrence_complex_string PASSED [ 98%]
+tests_manual/test_word_occurrence.py::test_word_occurrence_multiple_spaces PASSED [ 98%]
+tests_manual/test_word_patterns.py::test_basic_word_patterns PASSED      [ 99%]
+tests_manual/test_word_patterns.py::test_case_insensitivity PASSED       [ 99%]
+tests_manual/test_word_patterns.py::test_repeated_characters PASSED      [ 99%]
+tests_manual/test_word_patterns.py::test_empty_string PASSED             [ 99%]
+tests_manual/test_word_patterns.py::test_non_alphabetical_characters PASSED [100%]
+
+==================================== ERRORS ====================================
+____ ERROR collecting tests_manual/test_odd_even_transposition_parallel.py _____
+ImportError while importing test module '/Users/dechammacg/Documents/winter 2025/ESE/ESE_Assignment_Part2/tests_manual/test_odd_even_transposition_parallel.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+../../../../miniconda3/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests_manual/test_odd_even_transposition_parallel.py:2: in <module>
+    from src.odd_even_transposition_parallel import odd_even_transposition
+E   ModuleNotFoundError: No module named 'src.odd_even_transposition_parallel'
+=================================== FAILURES ===================================
+______________________________ test_fib_standard _______________________________
+
+    def test_fib_standard():
+        assert list(fib_iterative_yield(5)) == [0, 1, 1, 2, 3, 5]
+>       assert fib_recursive(10) == 55
+E       assert [0, 1, 1, 2, 3, 5, ...] == 55
+E        +  where [0, 1, 1, 2, 3, 5, ...] = fib_recursive(10)
+
+tests_manual/test_fibonacci.py:6: AssertionError
+_____________________ test_invalid_local_and_domain_chars ______________________
+
+    def test_invalid_local_and_domain_chars():
+        # Rules (3) and (5): Character validation
+>       assert is_valid_email_address("a(c)d@example.com") is False
+E       AssertionError: assert True is False
+E        +  where True = is_valid_email_address('a(c)d@example.com')
+
+tests_manual/test_is_valid_email_address.py:16: AssertionError
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.12.8-final-0 _______________
+
+Name                                              Stmts   Miss  Cover   Missing
+-------------------------------------------------------------------------------
+src/abs.py                                           33     10    70%   42, 50-57, 61-62
+src/alternative_string_arrange.py                    13      1    92%   20
+src/area_under_curve.py                              22      8    64%   37-45
+src/average_mean.py                                   5      0   100%
+src/barcode_validator.py                             24      5    79%   43, 49-54
+src/bead_sort.py                                     12      2    83%   20-21
+src/binary_insertion_sort.py                         23      7    70%   40-46
+src/binary_search.py                                116     83    28%   34-44, 53, 62, 72, 94-99, 106-152, 160-174, 181-193, 205-229
+src/binary_to_decimal.py                             13      0   100%
+src/bitap_string_match.py                            18      0   100%
+src/bitonic_sort.py                                  26      8    69%   53-62
+src/bogo_sort.py                                     14      3    79%   36-38
+src/boyer_moore_search.py                            23      1    96%   44
+src/bubble_sort.py                                   34     13    62%   35-56
+src/bucket_sort.py                                   13      1    92%   38
+src/capitalize.py                                     4      0   100%
+src/check_anagrams.py                                18      5    72%   22, 37-41
+src/circle_sort.py                                   30      3    90%   65-67
+src/cocktail_shaker_sort.py                          23      4    83%   36, 45-47
+src/comb_sort.py                                     19      3    84%   50-52
+src/count_vowels.py                                   5      0   100%
+src/counting_sort.py                                 24      5    79%   18, 57-61
+src/credit_card_validator.py                         33      4    88%   58-59, 62-63
+src/cycle_sort.py                                    25      4    84%   22, 32, 40-41
+src/double_linear_search.py                          13      1    92%   25
+src/double_linear_search_recursion.py                 9      1    89%   11
+src/double_sort.py                                   14      3    79%   32-34
+src/exchange_sort.py                                 11      3    73%   15-17
+src/exponential_search.py                            33     10    70%   27, 29, 54, 71-78
+src/external_sort.py                                100     67    33%   14-15, 18-21, 24, 27-41, 44, 49-56, 61-64, 67, 72-80, 83-86, 91, 94-98, 101-106, 111, 114-122, 125, 134, 140-150, 154
+src/factorial.py                                     18      4    78%   15, 28, 36-37
+src/fibonacci.py                                     99     67    32%   30-37, 46, 59-66, 92, 108-121, 129-143, 152-158, 176-185, 195-200, 205-212
+src/greatest_common_divisor.py                       17      9    47%   33-43, 47
+src/heap_sort.py                                     24      4    83%   39-42
+src/insertion_sort.py                                16      3    81%   44-46
+src/interpolation_search.py                          43     18    58%   20, 33-42, 57, 70-78
+src/intro_sort.py                                    69     44    36%   25-37, 42-51, 58-67, 72-83, 100-106, 112-114
+src/is_isogram.py                                     9      3    67%   19-22
+src/is_palindrome.py                                 70     23    67%   25, 60-87, 103, 117, 121, 123
+src/is_valid_email_address.py                        24      7    71%   88, 96, 100, 108-111
+src/iterating_through_submasks.py                    10      0   100%
+src/iterative_merge_sort.py                          31      6    81%   36, 59-64
+src/jump_search.py                                   30      9    70%   38, 43, 50-58
+src/largest_divisible_subset.py                      27      2    93%   52-53
+src/linear_search.py                                 23      9    61%   43, 47, 52-60
+src/linked_queue.py                                  42      3    93%   15, 43, 80
+src/longest_common_subsequence.py                    30      6    80%   52-58
+src/longest_increasing_subsequence.py                22      0   100%
+src/longest_increasing_subsequence_iterative.py      17      0   100%
+src/matrix_chain_multiplication.py                   37     24    35%   60-77, 103-107, 112-119
+src/matrix_chain_order.py                            31     12    61%   39-45, 54-60, 64
+src/max_subarray_sum.py                              13      2    85%   38-39
+src/median_of_medians.py                             38      2    95%   50, 65
+src/merge_insertion_sort.py                          65      6    91%   42, 158, 163, 171-173
+src/merge_sort.py                                    20      7    65%   44-50
+src/minimum_cost_path.py                             10      0   100%
+src/minimum_size_subarray_sum.py                     18      1    94%   14
+src/minimum_squares_to_represent_a_number.py         19      0   100%
+src/msd_radix_sort.py                                52      4    92%   59, 62, 87-88
+src/naive_string_search.py                           15      2    87%   28-29
+src/natural_sort.py                                   6      0   100%
+src/odd_even_sort.py                                 19      5    74%   31-36
+src/odd_even_transposition_single_threaded.py        10      2    80%   23-24
+src/palindrome.py                                    40     14    65%   74-78, 82-95
+src/pancake_sort.py                                  12      3    75%   27-29
+src/patience_sort.py                                 25      4    84%   28, 50-52
+src/pigeon_sort.py                                   22      3    86%   50-52
+src/prime_numbers.py                                 38      9    76%   58-63, 67-70
+src/quick_sort.py                                    14      3    79%   37-41
+src/radix_sort.py                                    17      0   100%
+src/range_sum_query.py                               13      0   100%
+src/recursive_insertion_sort.py                      16      4    75%   41-44
+src/recursive_mergesort_array.py                     29      0   100%
+src/recursive_quick_sort.py                           4      0   100%
+src/regex_match.py                                   27      0   100%
+src/remove_duplicate.py                               2      0   100%
+src/reverse_letters.py                                4      1    75%   12
+src/reverse_words.py                                  2      0   100%
+src/selection_sort.py                                15      4    73%   19-22
+src/sentinel_linear_search.py                        18      8    56%   33-42
+src/shell_sort.py                                    16      3    81%   27-29
+src/shrink_shell_sort.py                             13      0   100%
+src/slowsort.py                                      14      0   100%
+src/snake_case_to_camel_pascal_case.py               13      0   100%
+src/split.py                                         10      0   100%
+src/square_root.py                                   20      1    95%   40
+src/stack.py                                         73     41    44%   30, 33, 62, 70, 90, 97-139, 143
+src/stalin_sort.py                                    6      0   100%
+src/strand_sort.py                                   25      3    88%   34, 41-42
+src/temperature_conversions.py                       32     13    59%   33, 44, 54, 64, 75, 83, 91, 99, 107, 115, 123, 131, 147
+src/ternary_search.py                                53     34    36%   42-58, 69-82, 90-100
+src/tree_sort.py                                     34      1    97%   54
+src/upper.py                                          2      0   100%
+src/vigenere_cipher.py                               38     11    71%   5-17
+src/wave_string.py                                    2      0   100%
+src/wiggle_sort.py                                   12      6    50%   25-30
+src/wildcard_matching.py                             15      1    93%   41
+src/wildcard_pattern_matching.py                     27      5    81%   82-89
+src/word_occurrence.py                                9      2    78%   15-16
+src/word_patterns.py                                 27     15    44%   20-39
+-------------------------------------------------------------------------------
+TOTAL                                              2463    728    70%
+=========================== short test summary info ============================
+FAILED tests_manual/test_fibonacci.py::test_fib_standard - assert [0, 1, 1, 2...
+FAILED tests_manual/test_is_valid_email_address.py::test_invalid_local_and_domain_chars
+ERROR tests_manual/test_odd_even_transposition_parallel.py
+==================== 2 failed, 461 passed, 1 error in 0.67s ====================

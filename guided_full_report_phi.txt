@@ -1,0 +1,931 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.8, pytest-8.4.1, pluggy-1.5.0 -- /Users/dechammacg/miniconda3/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/dechammacg/Documents/winter 2025/ESE/ESE_Assignment_Part2 
+plugins: anyio-4.9.0, cov-7.0.0
+collecting ... collected 474 items
+
+tests_ai_guided/test_guided_abs.py::test_abs_val PASSED                  [  0%]
+tests_ai_guided/test_guided_abs.py::test_abs_min_max PASSED              [  0%]
+tests_ai_guided/test_guided_abs.py::test_abs_empty_lists PASSED          [  0%]
+tests_ai_guided/test_guided_alternative_string_arrange.py::test_arrange_extra_left PASSED [  0%]
+tests_ai_guided/test_guided_alternative_string_arrange.py::test_arrange_extra_right PASSED [  1%]
+tests_ai_guided/test_guided_alternative_string_arrange.py::test_arrange_empty_second PASSED [  1%]
+tests_ai_guided/test_guided_area_under_curve.py::test_trapezoidal_linear PASSED [  1%]
+tests_ai_guided/test_guided_area_under_curve.py::test_trapezoidal_constant PASSED [  1%]
+tests_ai_guided/test_guided_average_mean.py::test_mean_success PASSED    [  1%]
+tests_ai_guided/test_guided_average_mean.py::test_mean_empty PASSED      [  2%]
+tests_ai_guided/test_guided_barcode_validator.py::test_check_digit_13 PASSED [  2%]
+tests_ai_guided/test_guided_barcode_validator.py::test_is_valid_true PASSED [  2%]
+tests_ai_guided/test_guided_barcode_validator.py::test_get_barcode_valid PASSED [  2%]
+tests_ai_guided/test_guided_barcode_validator.py::test_get_barcode_error PASSED [  2%]
+tests_ai_guided/test_guided_bead_sort.py::test_bead_sort_integers PASSED [  3%]
+tests_ai_guided/test_guided_bead_sort.py::test_bead_sort_with_zero PASSED [  3%]
+tests_ai_guided/test_guided_bead_sort.py::test_bead_sort_type_error_floats PASSED [  3%]
+tests_ai_guided/test_guided_bead_sort.py::test_bead_sort_type_error_string PASSED [  3%]
+tests_ai_guided/test_guided_binary_insertion_sort.py::test_binary_insertion_standard PASSED [  4%]
+tests_ai_guided/test_guided_binary_insertion_sort.py::test_binary_insertion_strings PASSED [  4%]
+tests_ai_guided/test_guided_binary_insertion_sort.py::test_binary_insertion_empty PASSED [  4%]
+tests_ai_guided/test_guided_binary_search.py::test_binary_search_iterative PASSED [  4%]
+tests_ai_guided/test_guided_binary_search.py::test_bisect_left PASSED    [  4%]
+tests_ai_guided/test_guided_binary_to_decimal.py::test_bin_to_decimal_positive PASSED [  5%]
+tests_ai_guided/test_guided_binary_to_decimal.py::test_bin_to_decimal_negative PASSED [  5%]
+tests_ai_guided/test_guided_binary_to_decimal.py::test_bin_to_decimal_errors PASSED [  5%]
+tests_ai_guided/test_guided_bitap_string_match.py::test_bitap_standard_match PASSED [  5%]
+tests_ai_guided/test_guided_bitap_string_match.py::test_bitap_repeated_char PASSED [  5%]
+tests_ai_guided/test_guided_bitap_string_match.py::test_bitap_full_string_match PASSED [  6%]
+tests_ai_guided/test_guided_bitap_string_match.py::test_bitap_empty_pattern PASSED [  6%]
+tests_ai_guided/test_guided_bitap_string_match.py::test_bitap_single_char_end PASSED [  6%]
+tests_ai_guided/test_guided_bitap_string_match.py::test_bitap_no_match_long PASSED [  6%]
+tests_ai_guided/test_guided_bitap_string_match.py::test_bitap_no_match_short PASSED [  6%]
+tests_ai_guided/test_guided_bitonic_sort.py::test_bitonic_sort_ascending PASSED [  7%]
+tests_ai_guided/test_guided_bitonic_sort.py::test_bitonic_sort_descending PASSED [  7%]
+tests_ai_guided/test_guided_bogo_sort.py::test_bogo_sort_standard PASSED [  7%]
+tests_ai_guided/test_guided_bogo_sort.py::test_bogo_sort_empty PASSED    [  7%]
+tests_ai_guided/test_guided_bogo_sort.py::test_bogo_sort_negatives PASSED [  8%]
+tests_ai_guided/test_guided_boyer_moore_search.py::test_match_in_pattern PASSED [  8%]
+tests_ai_guided/test_guided_boyer_moore_search.py::test_mismatch_in_text PASSED [  8%]
+tests_ai_guided/test_guided_boyer_moore_search.py::test_bad_character_heuristic PASSED [  8%]
+tests_ai_guided/test_guided_bubble_sort.py::test_bubble_sort_variants[bubble_sort_iterative] PASSED [  8%]
+tests_ai_guided/test_guided_bubble_sort.py::test_bubble_sort_variants[bubble_sort_recursive] PASSED [  9%]
+tests_ai_guided/test_guided_bubble_sort.py::test_bubble_sort_empty PASSED [  9%]
+tests_ai_guided/test_guided_bucket_sort.py::test_bucket_sort_mixed PASSED [  9%]
+tests_ai_guided/test_guided_bucket_sort.py::test_bucket_sort_floats PASSED [  9%]
+tests_ai_guided/test_guided_bucket_sort.py::test_bucket_sort_single_element PASSED [  9%]
+tests_ai_guided/test_guided_bucket_sort.py::test_bucket_sort_duplicates PASSED [ 10%]
+tests_ai_guided/test_guided_capitalize.py::test_capitalize_standard PASSED [ 10%]
+tests_ai_guided/test_guided_capitalize.py::test_capitalize_numbers PASSED [ 10%]
+tests_ai_guided/test_guided_capitalize.py::test_capitalize_empty PASSED  [ 10%]
+tests_ai_guided/test_guided_check_anagrams.py::test_standard_anagram PASSED [ 10%]
+tests_ai_guided/test_guided_check_anagrams.py::test_anagram_with_spaces PASSED [ 11%]
+tests_ai_guided/test_guided_check_anagrams.py::test_anagram_with_uneven_spaces PASSED [ 11%]
+tests_ai_guided/test_guided_check_anagrams.py::test_not_an_anagram PASSED [ 11%]
+tests_ai_guided/test_guided_circle_sort.py::test_circle_sort_standard PASSED [ 11%]
+tests_ai_guided/test_guided_circle_sort.py::test_circle_sort_empty PASSED [ 12%]
+tests_ai_guided/test_guided_circle_sort.py::test_circle_sort_negatives PASSED [ 12%]
+tests_ai_guided/test_guided_circle_sort.py::test_circle_sort_all_cases PASSED [ 12%]
+tests_ai_guided/test_guided_cocktail_shaker_sort.py::test_cocktail_sort_mixed PASSED [ 12%]
+tests_ai_guided/test_guided_cocktail_shaker_sort.py::test_cocktail_sort_floats PASSED [ 12%]
+tests_ai_guided/test_guided_cocktail_shaker_sort.py::test_cocktail_sort_strings PASSED [ 13%]
+tests_ai_guided/test_guided_cocktail_shaker_sort.py::test_cocktail_sort_type_error PASSED [ 13%]
+tests_ai_guided/test_guided_comb_sort.py::test_comb_sort_standard PASSED [ 13%]
+tests_ai_guided/test_guided_comb_sort.py::test_comb_sort_empty PASSED    [ 13%]
+tests_ai_guided/test_guided_comb_sort.py::test_comb_sort_large_range PASSED [ 13%]
+tests_ai_guided/test_guided_count_vowels.py::test_count_vowels_basic PASSED [ 14%]
+tests_ai_guided/test_guided_count_vowels.py::test_count_vowels_mixed_case PASSED [ 14%]
+tests_ai_guided/test_guided_count_vowels.py::test_count_vowels_empty PASSED [ 14%]
+tests_ai_guided/test_guided_count_vowels.py::test_count_vowels_invalid_input PASSED [ 14%]
+tests_ai_guided/test_guided_counting_sort.py::test_line_18 PASSED        [ 14%]
+tests_ai_guided/test_guided_counting_sort.py::test_line_57 FAILED        [ 15%]
+tests_ai_guided/test_guided_counting_sort.py::test_line_59 FAILED        [ 15%]
+tests_ai_guided/test_guided_counting_sort.py::test_line_60 PASSED        [ 15%]
+tests_ai_guided/test_guided_counting_sort.py::test_line_61 PASSED        [ 15%]
+tests_ai_guided/test_guided_credit_card_validator.py::test_initial_digits PASSED [ 16%]
+tests_ai_guided/test_guided_credit_card_validator.py::test_luhn_logic PASSED [ 16%]
+tests_ai_guided/test_guided_credit_card_validator.py::test_full_validator_workflow PASSED [ 16%]
+tests_ai_guided/test_guided_cycle_sort.py::test_cycle_sort_integers PASSED [ 16%]
+tests_ai_guided/test_guided_cycle_sort.py::test_cycle_sort_floats PASSED [ 16%]
+tests_ai_guided/test_guided_cycle_sort.py::test_cycle_sort_empty PASSED  [ 17%]
+tests_ai_guided/test_guided_double_linear_search.py::test_search_found_start PASSED [ 17%]
+tests_ai_guided/test_guided_double_linear_search.py::test_search_found_end PASSED [ 17%]
+tests_ai_guided/test_guided_double_linear_search.py::test_search_found_middle PASSED [ 17%]
+tests_ai_guided/test_guided_double_linear_search.py::test_search_not_found PASSED [ 17%]
+tests_ai_guided/test_guided_double_linear_search_recursion.py::TestDoubleLinearSearch::test_range_search FAILED [ 18%]
+tests_ai_guided/test_guided_double_linear_search_recursion.py::TestDoubleLinearSearch::test_found_middle PASSED [ 18%]
+tests_ai_guided/test_guided_double_linear_search_recursion.py::TestDoubleLinearSearch::test_not_found_first PASSED [ 18%]
+tests_ai_guided/test_guided_double_linear_search_recursion.py::TestDoubleLinearSearch::test_not_found_middle FAILED [ 18%]
+tests_ai_guided/test_guided_double_linear_search_recursion.py::TestDoubleLinearSearch::test_single_element PASSED [ 18%]
+tests_ai_guided/test_guided_double_linear_search_recursion.py::TestDoubleLinearSearch::test_empty PASSED [ 19%]
+tests_ai_guided/test_guided_double_sort.py::test_double_sort_odd_negatives PASSED [ 19%]
+tests_ai_guided/test_guided_double_sort.py::test_double_sort_even_negatives PASSED [ 19%]
+tests_ai_guided/test_guided_double_sort.py::test_double_sort_validation PASSED [ 19%]
+tests_ai_guided/test_guided_exchange_sort.py::test_exchange_sort_reverse PASSED [ 20%]
+tests_ai_guided/test_guided_exchange_sort.py::test_exchange_sort_negatives PASSED [ 20%]
+tests_ai_guided/test_guided_exchange_sort.py::test_exchange_sort_mixed PASSED [ 20%]
+tests_ai_guided/test_guided_exponential_search.py::TestExponentialSearch::test_bin_rec_first PASSED [ 20%]
+tests_ai_guided/test_guided_exponential_search.py::TestExponentialSearch::test_bin_rec_last PASSED [ 20%]
+tests_ai_guided/test_guided_exponential_search.py::TestExponentialSearch::test_bin_rec_middle PASSED [ 21%]
+tests_ai_guided/test_guided_exponential_search.py::TestExponentialSearch::test_exp_first PASSED [ 21%]
+tests_ai_guided/test_guided_exponential_search.py::TestExponentialSearch::test_exp_last PASSED [ 21%]
+tests_ai_guided/test_guided_exponential_search.py::TestExponentialSearch::test_exp_middle PASSED [ 21%]
+tests_ai_guided/test_guided_exponential_search.py::TestExponentialSearch::test_exp_not_found PASSED [ 21%]
+tests_ai_guided/test_guided_external_sort.py::test_FileSplitter_write_block FAILED [ 22%]
+tests_ai_guided/test_guided_external_sort.py::test_FileSplitter_get_block_filenames FAILED [ 22%]
+tests_ai_guided/test_guided_external_sort.py::test_NWayMerge_select PASSED [ 22%]
+tests_ai_guided/test_guided_external_sort.py::test_FilesArray_refresh FAILED [ 22%]
+tests_ai_guided/test_guided_external_sort.py::test_FileMerger_merge_single_blocks FAILED [ 22%]
+tests_ai_guided/test_guided_external_sort.py::test_ExternalSort FAILED   [ 23%]
+tests_ai_guided/test_guided_factorial.py::test_factorial_standard PASSED [ 23%]
+tests_ai_guided/test_guided_factorial.py::test_factorial_errors PASSED   [ 23%]
+tests_ai_guided/test_guided_fibonacci.py::test_fib_standard FAILED       [ 23%]
+tests_ai_guided/test_guided_fibonacci.py::test_fib_errors PASSED         [ 24%]
+tests_ai_guided/test_guided_greatest_common_divisor.py::test_gcd_recursive PASSED [ 24%]
+tests_ai_guided/test_guided_greatest_common_divisor.py::test_gcd_iterative PASSED [ 24%]
+tests_ai_guided/test_guided_heap_sort.py::test_heapify_first_pass PASSED [ 24%]
+tests_ai_guided/test_guided_heap_sort.py::test_heap_sort_standard PASSED [ 24%]
+tests_ai_guided/test_guided_heap_sort.py::test_heap_sort_mixed PASSED    [ 25%]
+tests_ai_guided/test_guided_insertion_sort.py::test_merge_insertion_standard PASSED [ 25%]
+tests_ai_guided/test_guided_insertion_sort.py::test_merge_insertion_single FAILED [ 25%]
+tests_ai_guided/test_guided_insertion_sort.py::test_merge_insertion_negative PASSED [ 25%]
+tests_ai_guided/test_guided_insertion_sort.py::test_merge_insertion_already_sorted PASSED [ 25%]
+tests_ai_guided/test_guided_insertion_sort.py::test_merge_insertion_reverse PASSED [ 26%]
+tests_ai_guided/test_guided_interpolation_search.py::TestInterpolationSearch::test_ite_found_low PASSED [ 26%]
+tests_ai_guided/test_guided_interpolation_search.py::TestInterpolationSearch::test_ite_found_high PASSED [ 26%]
+tests_ai_guided/test_guided_interpolation_search.py::TestInterpolationSearch::test_ite_not_found_high PASSED [ 26%]
+tests_ai_guided/test_guided_interpolation_search.py::TestInterpolationSearch::test_ite_empty PASSED [ 27%]
+tests_ai_guided/test_guided_interpolation_search.py::TestInterpolationSearch::test_ite_single PASSED [ 27%]
+tests_ai_guided/test_guided_interpolation_search.py::TestInterpolationSearch::test_ite_not_found_low PASSED [ 27%]
+tests_ai_guided/test_guided_interpolation_search.py::TestInterpolationSearch::test_rec_found_first PASSED [ 27%]
+tests_ai_guided/test_guided_interpolation_search.py::TestInterpolationSearch::test_rec_found_last PASSED [ 27%]
+tests_ai_guided/test_guided_interpolation_search.py::TestInterpolationSearch::test_rec_found_middle PASSED [ 28%]
+tests_ai_guided/test_guided_interpolation_search.py::TestInterpolationSearch::test_rec_not_found_large PASSED [ 28%]
+tests_ai_guided/test_guided_interpolation_search.py::TestInterpolationSearch::test_rec_duplicate_not_found PASSED [ 28%]
+tests_ai_guided/test_guided_intro_sort.py::test_intro_sort_standard PASSED [ 28%]
+tests_ai_guided/test_guided_intro_sort.py::test_intro_sort_negatives PASSED [ 28%]
+tests_ai_guided/test_guided_intro_sort.py::test_intro_sort_empty PASSED  [ 29%]
+tests_ai_guided/test_guided_intro_sort.py::test_intro_sort_floats PASSED [ 29%]
+tests_ai_guided/test_guided_intro_sort.py::test_intro_sort_strings PASSED [ 29%]
+tests_ai_guided/test_guided_is_isogram.py::test_isogram_true PASSED      [ 29%]
+tests_ai_guided/test_guided_is_isogram.py::test_isogram_false PASSED     [ 29%]
+tests_ai_guided/test_guided_is_isogram.py::test_isogram_invalid_input PASSED [ 30%]
+tests_ai_guided/test_guided_is_palindrome.py::test_is_palindrome_linked_list PASSED [ 30%]
+tests_ai_guided/test_guided_is_palindrome.py::test_is_palindrome_dict PASSED [ 30%]
+tests_ai_guided/test_guided_is_valid_email_address.py::test_valid_emails PASSED [ 30%]
+tests_ai_guided/test_guided_is_valid_email_address.py::test_invalid_symbol_count PASSED [ 31%]
+tests_ai_guided/test_guided_is_valid_email_address.py::test_invalid_local_and_domain_chars FAILED [ 31%]
+tests_ai_guided/test_guided_is_valid_email_address.py::test_dot_placement_rules PASSED [ 31%]
+tests_ai_guided/test_guided_is_valid_email_address.py::test_length_constraints PASSED [ 31%]
+tests_ai_guided/test_guided_iterating_through_submasks.py::TestSubmasksDoctests::test_case_15 PASSED [ 31%]
+tests_ai_guided/test_guided_iterating_through_submasks.py::TestSubmasksDoctests::test_case_13 PASSED [ 32%]
+tests_ai_guided/test_guided_iterating_through_submasks.py::TestSubmasksDoctests::test_case_negative PASSED [ 32%]
+tests_ai_guided/test_guided_iterating_through_submasks.py::TestSubmasksDoctests::test_case_zero PASSED [ 32%]
+tests_ai_guided/test_guided_iterative_merge_sort.py::test_line_36 PASSED [ 32%]
+tests_ai_guided/test_guided_iterative_merge_sort.py::test_lines_59_to_64 PASSED [ 32%]
+tests_ai_guided/test_guided_jump_search.py::TestJumpSearch::test_found_middle PASSED [ 33%]
+tests_ai_guided/test_guided_jump_search.py::TestJumpSearch::test_not_found_in_range PASSED [ 33%]
+tests_ai_guided/test_guided_jump_search.py::TestJumpSearch::test_not_found_at_start_and_end FAILED [ 33%]
+tests_ai_guided/test_guided_jump_search.py::TestJumpSearch::test_not_found_in_large_sorted_array PASSED [ 33%]
+tests_ai_guided/test_guided_jump_search.py::TestJumpSearch::test_found_in_middle_of_sorted_array FAILED [ 33%]
+tests_ai_guided/test_guided_jump_search.py::TestJumpSearch::test_found_negative_at_start FAILED [ 34%]
+tests_ai_guided/test_guided_largest_divisible_subset.py::TestLargestDivisibleSubset::test_mixed_sequence PASSED [ 34%]
+tests_ai_guided/test_guided_largest_divisible_subset.py::TestLargestDivisibleSubset::test_small_sequence PASSED [ 34%]
+tests_ai_guided/test_guided_largest_divisible_subset.py::TestLargestDivisibleSubset::test_negative_numbers PASSED [ 34%]
+tests_ai_guided/test_guided_largest_divisible_subset.py::TestLargestDivisibleSubset::test_power_of_two PASSED [ 35%]
+tests_ai_guided/test_guided_largest_divisible_subset.py::TestLargestDivisibleSubset::test_tuple_input PASSED [ 35%]
+tests_ai_guided/test_guided_largest_divisible_subset.py::TestLargestDivisibleSubset::test_all_ones PASSED [ 35%]
+tests_ai_guided/test_guided_largest_divisible_subset.py::TestLargestDivisibleSubset::test_all_zeros PASSED [ 35%]
+tests_ai_guided/test_guided_largest_divisible_subset.py::TestLargestDivisibleSubset::test_all_negative_ones PASSED [ 35%]
+tests_ai_guided/test_guided_largest_divisible_subset.py::TestLargestDivisibleSubset::test_empty_list PASSED [ 36%]
+tests_ai_guided/test_guided_linear_search.py::test_linear_search PASSED  [ 36%]
+tests_ai_guided/test_guided_linear_search.py::test_recursive_linear_search PASSED [ 36%]
+tests_ai_guided/test_guided_linked_queue.py::test_queue_operations PASSED [ 36%]
+tests_ai_guided/test_guided_linked_queue.py::test_queue_empty_error PASSED [ 36%]
+tests_ai_guided/test_guided_longest_common_subsequence.py::TestLongestCommonSubsequence::test_programming_gaming PASSED [ 37%]
+tests_ai_guided/test_guided_longest_common_subsequence.py::TestLongestCommonSubsequence::test_physics_smartphone PASSED [ 37%]
+tests_ai_guided/test_guided_longest_common_subsequence.py::TestLongestCommonSubsequence::test_computer_food PASSED [ 37%]
+tests_ai_guided/test_guided_longest_common_subsequence.py::TestLongestCommonSubsequence::test_empty_string_y PASSED [ 37%]
+tests_ai_guided/test_guided_longest_common_subsequence.py::TestLongestCommonSubsequence::test_empty_string_x PASSED [ 37%]
+tests_ai_guided/test_guided_longest_common_subsequence.py::TestLongestCommonSubsequence::test_both_empty PASSED [ 38%]
+tests_ai_guided/test_guided_longest_common_subsequence.py::TestLongestCommonSubsequence::test_no_common PASSED [ 38%]
+tests_ai_guided/test_guided_longest_common_subsequence.py::TestLongestCommonSubsequence::test_identical PASSED [ 38%]
+tests_ai_guided/test_guided_longest_common_subsequence.py::TestLongestCommonSubsequence::test_single_char_match PASSED [ 38%]
+tests_ai_guided/test_guided_longest_common_subsequence.py::TestLongestCommonSubsequence::test_single_char_no_match PASSED [ 39%]
+tests_ai_guided/test_guided_longest_common_subsequence.py::TestLongestCommonSubsequence::test_interleaved PASSED [ 39%]
+tests_ai_guided/test_guided_longest_common_subsequence.py::TestLongestCommonSubsequence::test_no_repeated PASSED [ 39%]
+tests_ai_guided/test_guided_longest_increasing_subsequence.py::TestLongestIncreasingSubsequence::test_case_1 PASSED [ 39%]
+tests_ai_guided/test_guided_longest_increasing_subsequence.py::TestLongestIncreasingSubsequence::test_case_2 PASSED [ 39%]
+tests_ai_guided/test_guided_longest_increasing_subsequence.py::TestLongestIncreasingSubsequence::test_case_3 PASSED [ 40%]
+tests_ai_guided/test_guided_longest_increasing_subsequence.py::TestLongestIncreasingSubsequence::test_case_4 PASSED [ 40%]
+tests_ai_guided/test_guided_longest_increasing_subsequence.py::TestLongestIncreasingSubsequence::test_case_5 PASSED [ 40%]
+tests_ai_guided/test_guided_longest_increasing_subsequence.py::TestLongestIncreasingSubsequence::test_case_empty PASSED [ 40%]
+tests_ai_guided/test_guided_longest_increasing_subsequence_iterative.py::TestLISDoctests::test_case_standard PASSED [ 40%]
+tests_ai_guided/test_guided_longest_increasing_subsequence_iterative.py::TestLISDoctests::test_case_mixed PASSED [ 41%]
+tests_ai_guided/test_guided_longest_increasing_subsequence_iterative.py::TestLISDoctests::test_case_duplicates PASSED [ 41%]
+tests_ai_guided/test_guided_longest_increasing_subsequence_iterative.py::TestLISDoctests::test_case_ascending PASSED [ 41%]
+tests_ai_guided/test_guided_longest_increasing_subsequence_iterative.py::TestLISDoctests::test_case_identical PASSED [ 41%]
+tests_ai_guided/test_guided_longest_increasing_subsequence_iterative.py::TestLISDoctests::test_case_empty PASSED [ 41%]
+tests_ai_guided/test_guided_matrix_chain_multiplication.py::test_case_within_matrix_chain[dims0] FAILED [ 42%]
+tests_ai_guided/test_guided_matrix_chain_multiplication.py::test_case_single_matrices[small_matrices0] FAILED [ 42%]
+tests_ai_guided/test_guided_matrix_chain_multiplication.py::test_case_single_matrices[small_matrices1] FAILED [ 42%]
+tests_ai_guided/test_guided_matrix_chain_multiplication.py::test_case_pair_of_matrices[two_matrices0] FAILED [ 42%]
+tests_ai_guided/test_guided_matrix_chain_multiplication.py::test_case_pair_of_matrices[two_matrices1] FAILED [ 43%]
+tests_ai_guided/test_guided_matrix_chain_multiplication.py::test_case_largest_range[large_range0] FAILED [ 43%]
+tests_ai_guided/test_guided_matrix_chain_order.py::TestMatrixChainOrderDoctests::test_case_simple_chain PASSED [ 43%]
+tests_ai_guided/test_guided_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_all_positive PASSED [ 43%]
+tests_ai_guided/test_guided_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_zeros PASSED [ 43%]
+tests_ai_guided/test_guided_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_floats PASSED [ 44%]
+tests_ai_guided/test_guided_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_positive_with_negative PASSED [ 44%]
+tests_ai_guided/test_guided_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_standard_kadane PASSED [ 44%]
+tests_ai_guided/test_guided_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_mixed PASSED [ 44%]
+tests_ai_guided/test_guided_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_all_negative PASSED [ 44%]
+tests_ai_guided/test_guided_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_all_negative_allow_empty PASSED [ 45%]
+tests_ai_guided/test_guided_max_subarray_sum.py::TestMaxSubarraySumDoctests::test_case_empty_list PASSED [ 45%]
+tests_ai_guided/test_guided_median_of_medians.py::TestMedianOfMedians::test_m5_case_1 PASSED [ 45%]
+tests_ai_guided/test_guided_median_of_medians.py::TestMedianOfMedians::test_m5_case_2 PASSED [ 45%]
+tests_ai_guided/test_guided_median_of_medians.py::TestMedianOfMedians::test_m5_case_3 PASSED [ 45%]
+tests_ai_guided/test_guided_median_of_medians.py::TestMedianOfMedians::test_m5_case_4 PASSED [ 46%]
+tests_ai_guided/test_guided_median_of_medians.py::TestMedianOfMedians::test_mom_case_1 PASSED [ 46%]
+tests_ai_guided/test_guided_median_of_medians.py::TestMedianOfMedians::test_qs_case_1 PASSED [ 46%]
+tests_ai_guided/test_guided_median_of_medians.py::TestMedianOfMedians::test_qs_case_2 PASSED [ 46%]
+tests_ai_guided/test_guided_median_of_medians.py::TestMedianOfMedians::test_qs_case_3 PASSED [ 47%]
+tests_ai_guided/test_guided_median_of_medians.py::TestMedianOfMedians::test_qs_case_4 PASSED [ 47%]
+tests_ai_guided/test_guided_merge_insertion_sort.py::test_line_42 PASSED [ 47%]
+tests_ai_guided/test_guided_merge_insertion_sort.py::test_line_158 PASSED [ 47%]
+tests_ai_guided/test_guided_merge_insertion_sort.py::test_line_163 FAILED [ 47%]
+tests_ai_guided/test_guided_merge_insertion_sort.py::test_line_171 FAILED [ 48%]
+tests_ai_guided/test_guided_merge_insertion_sort.py::test_line_172 PASSED [ 48%]
+tests_ai_guided/test_guided_merge_insertion_sort.py::test_line_173 PASSED [ 48%]
+tests_ai_guided/test_guided_merge_sort.py::test_merge_sort_standard PASSED [ 48%]
+tests_ai_guided/test_guided_merge_sort.py::test_merge_sort_empty PASSED  [ 48%]
+tests_ai_guided/test_guided_merge_sort.py::test_merge_sort_negatives PASSED [ 49%]
+tests_ai_guided/test_guided_minimum_cost_path.py::TestMinimumCostPathDoctests::test_case_small_matrix PASSED [ 49%]
+tests_ai_guided/test_guided_minimum_cost_path.py::TestMinimumCostPathDoctests::test_case_square_matrix PASSED [ 49%]
+tests_ai_guided/test_guided_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_standard PASSED [ 49%]
+tests_ai_guided/test_guided_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_negatives PASSED [ 50%]
+tests_ai_guided/test_guided_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_no_solution PASSED [ 50%]
+tests_ai_guided/test_guided_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_target_ten PASSED [ 50%]
+tests_ai_guided/test_guided_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_single_element_match PASSED [ 50%]
+tests_ai_guided/test_guided_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_empty_zero_target PASSED [ 50%]
+tests_ai_guided/test_guided_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_non_empty_zero_target PASSED [ 51%]
+tests_ai_guided/test_guided_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_large_values PASSED [ 51%]
+tests_ai_guided/test_guided_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_late_match PASSED [ 51%]
+tests_ai_guided/test_guided_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_empty_positive_target PASSED [ 51%]
+tests_ai_guided/test_guided_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_small_list PASSED [ 51%]
+tests_ai_guided/test_guided_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_negative_target_empty PASSED [ 52%]
+tests_ai_guided/test_guided_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_negative_target_list PASSED [ 52%]
+tests_ai_guided/test_guided_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_none_input PASSED [ 52%]
+tests_ai_guided/test_guided_minimum_size_subarray_sum.py::TestMinimumSubarraySumDoctests::test_case_invalid_type PASSED [ 52%]
+tests_ai_guided/test_guided_minimum_squares_to_represent_a_number.py::TestMinimumSquaresDoctests::test_case_25 PASSED [ 52%]
+tests_ai_guided/test_guided_minimum_squares_to_represent_a_number.py::TestMinimumSquaresDoctests::test_case_37 PASSED [ 53%]
+tests_ai_guided/test_guided_minimum_squares_to_represent_a_number.py::TestMinimumSquaresDoctests::test_case_21 PASSED [ 53%]
+tests_ai_guided/test_guided_minimum_squares_to_represent_a_number.py::TestMinimumSquaresDoctests::test_case_58 PASSED [ 53%]
+tests_ai_guided/test_guided_minimum_squares_to_represent_a_number.py::TestMinimumSquaresDoctests::test_case_negative_one PASSED [ 53%]
+tests_ai_guided/test_guided_minimum_squares_to_represent_a_number.py::TestMinimumSquaresDoctests::test_case_zero PASSED [ 54%]
+tests_ai_guided/test_guided_minimum_squares_to_represent_a_number.py::TestMinimumSquaresDoctests::test_case_float_input PASSED [ 54%]
+tests_ai_guided/test_guided_msd_radix_sort.py::test_msd_radix_sort_standard PASSED [ 54%]
+tests_ai_guided/test_guided_msd_radix_sort.py::test_msd_radix_sort_empty PASSED [ 54%]
+tests_ai_guided/test_guided_msd_radix_sort.py::test_msd_radix_sort_duplicates PASSED [ 54%]
+tests_ai_guided/test_guided_msd_radix_sort.py::test_msd_radix_sort_large PASSED [ 55%]
+tests_ai_guided/test_guided_msd_radix_sort.py::test_msd_radix_sort_value_error PASSED [ 55%]
+tests_ai_guided/test_guided_msd_radix_sort.py::test_msd_radix_inplace PASSED [ 55%]
+tests_ai_guided/test_guided_naive_string_search.py::test_naive_multiple_occurrences PASSED [ 55%]
+tests_ai_guided/test_guided_naive_string_search.py::test_naive_pattern_longer_than_string PASSED [ 55%]
+tests_ai_guided/test_guided_naive_string_search.py::test_naive_empty_string PASSED [ 56%]
+tests_ai_guided/test_guided_naive_string_search.py::test_naive_exact_match PASSED [ 56%]
+tests_ai_guided/test_guided_naive_string_search.py::test_naive_match_at_end PASSED [ 56%]
+tests_ai_guided/test_guided_natural_sort.py::test_natural_sort_measurements PASSED [ 56%]
+tests_ai_guided/test_guided_natural_sort.py::test_natural_sort_mixed_case PASSED [ 56%]
+tests_ai_guided/test_guided_odd_even_sort.py::test_odd_even_sort_standard PASSED [ 57%]
+tests_ai_guided/test_guided_odd_even_sort.py::test_odd_even_sort_empty PASSED [ 57%]
+tests_ai_guided/test_guided_odd_even_sort.py::test_odd_even_sort_negatives PASSED [ 57%]
+tests_ai_guided/test_guided_odd_even_sort.py::test_odd_even_sort_already_sorted PASSED [ 57%]
+tests_ai_guided/test_guided_odd_even_transposition_single_threaded.py::test_transposition_single_reverse PASSED [ 58%]
+tests_ai_guided/test_guided_odd_even_transposition_single_threaded.py::test_transposition_single_mixed PASSED [ 58%]
+tests_ai_guided/test_guided_odd_even_transposition_single_threaded.py::test_transposition_single_floats PASSED [ 58%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_standard[MALAYALAM-True] PASSED [ 58%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_standard[String-False] PASSED [ 58%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_standard[rotor-True] PASSED [ 59%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_standard[level-True] PASSED [ 59%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_standard[A-True] PASSED [ 59%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_standard[BB-True] PASSED [ 59%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_standard[ABC-False] PASSED [ 59%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_standard[amanaplanacanalpanama-True] PASSED [ 60%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_standard[abcdba-False] PASSED [ 60%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_standard[AB-False] PASSED [ 60%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_recursive[MALAYALAM-True] PASSED [ 60%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_recursive[String-False] PASSED [ 60%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_recursive[rotor-True] PASSED [ 61%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_recursive[level-True] PASSED [ 61%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_recursive[A-True] PASSED [ 61%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_recursive[BB-True] PASSED [ 61%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_recursive[ABC-False] PASSED [ 62%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_recursive[amanaplanacanalpanama-True] PASSED [ 62%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_recursive[abcdba-False] PASSED [ 62%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_recursive[AB-False] PASSED [ 62%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_slice[MALAYALAM-True] PASSED [ 62%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_slice[String-False] PASSED [ 63%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_slice[rotor-True] PASSED [ 63%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_slice[level-True] PASSED [ 63%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_slice[A-True] PASSED [ 63%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_slice[BB-True] PASSED [ 63%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_slice[ABC-False] PASSED [ 64%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_slice[amanaplanacanalpanama-True] PASSED [ 64%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_slice[abcdba-False] PASSED [ 64%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_slice[AB-False] PASSED [ 64%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_traversal[MALAYALAM-True] PASSED [ 64%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_traversal[String-False] PASSED [ 65%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_traversal[rotor-True] PASSED [ 65%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_traversal[level-True] PASSED [ 65%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_traversal[A-True] PASSED [ 65%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_traversal[BB-True] PASSED [ 66%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_traversal[ABC-False] PASSED [ 66%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_traversal[amanaplanacanalpanama-True] PASSED [ 66%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_traversal[abcdba-False] PASSED [ 66%]
+tests_ai_guided/test_guided_palindrome.py::test_palindrome_traversal[AB-False] PASSED [ 66%]
+tests_ai_guided/test_guided_pancake_sort.py::test_pancake_sort_standard PASSED [ 67%]
+tests_ai_guided/test_guided_pancake_sort.py::test_pancake_sort_empty PASSED [ 67%]
+tests_ai_guided/test_guided_pancake_sort.py::test_pancake_sort_negative PASSED [ 67%]
+tests_ai_guided/test_guided_patience_sort.py::test_patience_standard PASSED [ 67%]
+tests_ai_guided/test_guided_patience_sort.py::test_patience_empty PASSED [ 67%]
+tests_ai_guided/test_guided_patience_sort.py::test_patience_negatives PASSED [ 68%]
+tests_ai_guided/test_guided_pigeon_sort.py::test_pigeon_standard PASSED  [ 68%]
+tests_ai_guided/test_guided_pigeon_sort.py::test_pigeon_empty PASSED     [ 68%]
+tests_ai_guided/test_guided_pigeon_sort.py::test_pigeon_negative_range PASSED [ 68%]
+tests_ai_guided/test_guided_prime_numbers.py::test_primes_generators PASSED [ 68%]
+tests_ai_guided/test_guided_prime_numbers.py::test_primes_empty_cases PASSED [ 69%]
+tests_ai_guided/test_guided_quick_sort.py::test_recursive_quick_sort_integers PASSED [ 69%]
+tests_ai_guided/test_guided_quick_sort.py::test_recursive_quick_sort_floats PASSED [ 69%]
+tests_ai_guided/test_guided_quick_sort.py::test_recursive_quick_sort_string PASSED [ 69%]
+tests_ai_guided/test_guided_quick_sort.py::test_recursive_quick_sort_integers_pivot PASSED [ 70%]
+tests_ai_guided/test_guided_radix_sort.py::test_radix_basic PASSED       [ 70%]
+tests_ai_guided/test_guided_radix_sort.py::test_radix_range PASSED       [ 70%]
+tests_ai_guided/test_guided_radix_sort.py::test_radix_reversed_range PASSED [ 70%]
+tests_ai_guided/test_guided_radix_sort.py::test_radix_powers_of_ten PASSED [ 70%]
+tests_ai_guided/test_guided_range_sum_query.py::TestRangeSumQuery::test_standard_queries PASSED [ 71%]
+tests_ai_guided/test_guided_recursive_insertion_sort.py::test_rec_insertion_duplicates PASSED [ 71%]
+tests_ai_guided/test_guided_recursive_insertion_sort.py::test_rec_insertion_negative PASSED [ 71%]
+tests_ai_guided/test_guided_recursive_insertion_sort.py::test_rec_insertion_single PASSED [ 71%]
+tests_ai_guided/test_guided_recursive_insertion_sort.py::test_insert_next_basic PASSED [ 71%]
+tests_ai_guided/test_guided_recursive_insertion_sort.py::test_insert_next_no_change PASSED [ 72%]
+tests_ai_guided/test_guided_recursive_insertion_sort.py::test_insert_next_empty PASSED [ 72%]
+tests_ai_guided/test_guided_recursive_mergesort_array.py::test_merge_descending PASSED [ 72%]
+tests_ai_guided/test_guided_recursive_mergesort_array.py::test_merge_ascending PASSED [ 72%]
+tests_ai_guided/test_guided_recursive_mergesort_array.py::test_merge_mixed PASSED [ 72%]
+tests_ai_guided/test_guided_recursive_mergesort_array.py::test_merge_single PASSED [ 73%]
+tests_ai_guided/test_guided_recursive_mergesort_array.py::test_merge_empty PASSED [ 73%]
+tests_ai_guided/test_guided_recursive_quick_sort.py::test_recursive_quick_sort_integers PASSED [ 73%]
+tests_ai_guided/test_guided_recursive_quick_sort.py::test_recursive_quick_sort_floats PASSED [ 73%]
+tests_ai_guided/test_guided_recursive_quick_sort.py::test_recursive_quick_sort_string PASSED [ 74%]
+tests_ai_guided/test_guided_regex_match.py::TestRegexMatch::test_recursive_dot PASSED [ 74%]
+tests_ai_guided/test_guided_regex_match.py::TestRegexMatch::test_recursive_star_complex PASSED [ 74%]
+tests_ai_guided/test_guided_regex_match.py::TestRegexMatch::test_recursive_star_end PASSED [ 74%]
+tests_ai_guided/test_guided_regex_match.py::TestRegexMatch::test_recursive_mismatch PASSED [ 74%]
+tests_ai_guided/test_guided_regex_match.py::TestRegexMatch::test_recursive_dot_star PASSED [ 75%]
+tests_ai_guided/test_guided_regex_match.py::TestRegexMatch::test_dp_dot PASSED [ 75%]
+tests_ai_guided/test_guided_regex_match.py::TestRegexMatch::test_dp_star_complex PASSED [ 75%]
+tests_ai_guided/test_guided_regex_match.py::TestRegexMatch::test_dp_star_end PASSED [ 75%]
+tests_ai_guided/test_guided_regex_match.py::TestRegexMatch::test_dp_mismatch PASSED [ 75%]
+tests_ai_guided/test_guided_regex_match.py::TestRegexMatch::test_dp_dot_star PASSED [ 76%]
+tests_ai_guided/test_guided_remove_duplicate.py::test_remove_duplicate_standard PASSED [ 76%]
+tests_ai_guided/test_guided_remove_duplicate.py::test_remove_duplicate_extra_spaces PASSED [ 76%]
+tests_ai_guided/test_guided_reverse_letters.py::test_reverse_with_length_threshold PASSED [ 76%]
+tests_ai_guided/test_guided_reverse_letters.py::test_reverse_with_short_threshold PASSED [ 77%]
+tests_ai_guided/test_guided_reverse_letters.py::test_reverse_all_numbers PASSED [ 77%]
+tests_ai_guided/test_guided_reverse_letters.py::test_reverse_single_word_palindrome PASSED [ 77%]
+tests_ai_guided/test_guided_reverse_words.py::test_reverse_words_standard PASSED [ 77%]
+tests_ai_guided/test_guided_reverse_words.py::test_reverse_words_multiple_spaces PASSED [ 77%]
+tests_ai_guided/test_guided_selection_sort.py::test_selection_standard PASSED [ 78%]
+tests_ai_guided/test_guided_selection_sort.py::test_selection_empty PASSED [ 78%]
+tests_ai_guided/test_guided_selection_sort.py::test_selection_negative PASSED [ 78%]
+tests_ai_guided/test_guided_sentinel_linear_search.py::TestSentinelLinearSearch::test_search_first PASSED [ 78%]
+tests_ai_guided/test_guided_sentinel_linear_search.py::TestSentinelLinearSearch::test_search_last PASSED [ 78%]
+tests_ai_guided/test_guided_sentinel_linear_search.py::TestSentinelLinearSearch::test_search_middle PASSED [ 79%]
+tests_ai_guided/test_guided_sentinel_linear_search.py::TestSentinelLinearSearch::test_search_not_found PASSED [ 79%]
+tests_ai_guided/test_guided_shell_sort.py::test_shell_pure_standard PASSED [ 79%]
+tests_ai_guided/test_guided_shell_sort.py::test_shell_pure_empty PASSED  [ 79%]
+tests_ai_guided/test_guided_shell_sort.py::test_shell_pure_negative PASSED [ 79%]
+tests_ai_guided/test_guided_shrink_shell_sort.py::test_shrink_shell_basic PASSED [ 80%]
+tests_ai_guided/test_guided_shrink_shell_sort.py::test_shrink_shell_empty PASSED [ 80%]
+tests_ai_guided/test_guided_shrink_shell_sort.py::test_shrink_shell_single PASSED [ 80%]
+tests_ai_guided/test_guided_slowsort.py::test_slowsort_standard PASSED   [ 80%]
+tests_ai_guided/test_guided_slowsort.py::test_slowsort_empty PASSED      [ 81%]
+tests_ai_guided/test_guided_slowsort.py::test_slowsort_single PASSED     [ 81%]
+tests_ai_guided/test_guided_slowsort.py::test_slowsort_already_sorted PASSED [ 81%]
+tests_ai_guided/test_guided_slowsort.py::test_slowsort_reverse PASSED    [ 81%]
+tests_ai_guided/test_guided_slowsort.py::test_slowsort_partial_range PASSED [ 81%]
+tests_ai_guided/test_guided_snake_case_to_camel_pascal_case.py::test_snake_to_camel_standard PASSED [ 82%]
+tests_ai_guided/test_guided_snake_case_to_camel_pascal_case.py::test_snake_to_pascal PASSED [ 82%]
+tests_ai_guided/test_guided_snake_case_to_camel_pascal_case.py::test_snake_with_numbers PASSED [ 82%]
+tests_ai_guided/test_guided_snake_case_to_camel_pascal_case.py::test_invalid_input_type_error PASSED [ 82%]
+tests_ai_guided/test_guided_snake_case_to_camel_pascal_case.py::test_invalid_boolean_parameter_error PASSED [ 82%]
+tests_ai_guided/test_guided_split.py::test_split_custom_separator PASSED [ 83%]
+tests_ai_guided/test_guided_split.py::test_split_default_space PASSED    [ 83%]
+tests_ai_guided/test_guided_split.py::test_split_dates PASSED            [ 83%]
+tests_ai_guided/test_guided_split.py::test_split_time PASSED             [ 83%]
+tests_ai_guided/test_guided_split.py::test_split_consecutive_separators PASSED [ 83%]
+tests_ai_guided/test_guided_square_root.py::test_square_root_positive_integers PASSED [ 84%]
+tests_ai_guided/test_guided_square_root.py::test_square_root_floating_point PASSED [ 84%]
+tests_ai_guided/test_guided_square_root.py::test_square_root_large_range_accuracy PASSED [ 84%]
+tests_ai_guided/test_guided_square_root.py::test_square_root_negative_input_error PASSED [ 84%]
+tests_ai_guided/test_guided_stack.py::test_stack_push_pop PASSED         [ 85%]
+tests_ai_guided/test_guided_stack.py::test_stack_errors PASSED           [ 85%]
+tests_ai_guided/test_guided_stalin_sort.py::test_stalin_unordered PASSED [ 85%]
+tests_ai_guided/test_guided_stalin_sort.py::test_stalin_ordered PASSED   [ 85%]
+tests_ai_guided/test_guided_stalin_sort.py::test_stalin_duplicates PASSED [ 85%]
+tests_ai_guided/test_guided_stalin_sort.py::test_stalin_drop_end PASSED  [ 86%]
+tests_ai_guided/test_guided_stalin_sort.py::test_stalin_drop_most PASSED [ 86%]
+tests_ai_guided/test_guided_stalin_sort.py::test_stalin_reverse PASSED   [ 86%]
+tests_ai_guided/test_guided_strand_sort.py::test_strand_ascending PASSED [ 86%]
+tests_ai_guided/test_guided_strand_sort.py::test_strand_descending PASSED [ 86%]
+tests_ai_guided/test_guided_temperature_conversions.py::test_celsius_conversions PASSED [ 87%]
+tests_ai_guided/test_guided_temperature_conversions.py::test_reaumur_conversions PASSED [ 87%]
+tests_ai_guided/test_guided_temperature_conversions.py::test_conversion_errors PASSED [ 87%]
+tests_ai_guided/test_guided_ternary_search.py::TestTernarySearch::test_lin_search_found PASSED [ 87%]
+tests_ai_guided/test_guided_ternary_search.py::TestTernarySearch::test_lin_search_not_found_range PASSED [ 87%]
+tests_ai_guided/test_guided_ternary_search.py::TestTernarySearch::test_lin_search_negative PASSED [ 88%]
+tests_ai_guided/test_guided_ternary_search.py::TestTernarySearch::test_lin_search_single PASSED [ 88%]
+tests_ai_guided/test_guided_ternary_search.py::TestTernarySearch::test_ite_found_middle PASSED [ 88%]
+tests_ai_guided/test_guided_ternary_search.py::TestTernarySearch::test_ite_not_found PASSED [ 88%]
+tests_ai_guided/test_guided_ternary_search.py::TestTernarySearch::test_ite_empty PASSED [ 89%]
+tests_ai_guided/test_guided_ternary_search.py::TestTernarySearch::test_rec_found PASSED [ 89%]
+tests_ai_guided/test_guided_ternary_search.py::TestTernarySearch::test_rec_not_found PASSED [ 89%]
+tests_ai_guided/test_guided_ternary_search.py::TestTernarySearch::test_rec_empty PASSED [ 89%]
+tests_ai_guided/test_guided_ternary_search.py::TestTernarySearch::test_rec_floats PASSED [ 89%]
+tests_ai_guided/test_guided_tree_sort.py::test_tree_empty PASSED         [ 90%]
+tests_ai_guided/test_guided_tree_sort.py::test_tree_single PASSED        [ 90%]
+tests_ai_guided/test_guided_tree_sort.py::test_tree_two_elements PASSED  [ 90%]
+tests_ai_guided/test_guided_tree_sort.py::test_tree_list_input PASSED    [ 90%]
+tests_ai_guided/test_guided_tree_sort.py::test_tree_mixed_negatives PASSED [ 90%]
+tests_ai_guided/test_guided_upper.py::test_upper_lowercase PASSED        [ 91%]
+tests_ai_guided/test_guided_upper.py::test_upper_mixed_case PASSED       [ 91%]
+tests_ai_guided/test_guided_upper.py::test_upper_already_upper PASSED    [ 91%]
+tests_ai_guided/test_guided_upper.py::test_upper_with_symbols PASSED     [ 91%]
+tests_ai_guided/test_guided_vigenere_cipher.py::test_vigenere_encryption PASSED [ 91%]
+tests_ai_guided/test_guided_vigenere_cipher.py::test_vigenere_decryption PASSED [ 92%]
+tests_ai_guided/test_guided_wave_string.py::test_wave_cat PASSED         [ 92%]
+tests_ai_guided/test_guided_wave_string.py::test_wave_one PASSED         [ 92%]
+tests_ai_guided/test_guided_wave_string.py::test_wave_book PASSED        [ 92%]
+tests_ai_guided/test_guided_wiggle_sort.py::test_wiggle_standard PASSED  [ 93%]
+tests_ai_guided/test_guided_wiggle_sort.py::test_wiggle_empty PASSED     [ 93%]
+tests_ai_guided/test_guided_wiggle_sort.py::test_wiggle_negative_integers PASSED [ 93%]
+tests_ai_guided/test_guided_wiggle_sort.py::test_wiggle_floats PASSED    [ 93%]
+tests_ai_guided/test_guided_wildcard_matching.py::TestWildcardMatching::test_empty_both PASSED [ 93%]
+tests_ai_guided/test_guided_wildcard_matching.py::TestWildcardMatching::test_mismatch_length PASSED [ 94%]
+tests_ai_guided/test_guided_wildcard_matching.py::TestWildcardMatching::test_exact_match PASSED [ 94%]
+tests_ai_guided/test_guided_wildcard_matching.py::TestWildcardMatching::test_star_at_start PASSED [ 94%]
+tests_ai_guided/test_guided_wildcard_matching.py::TestWildcardMatching::test_star_at_end PASSED [ 94%]
+tests_ai_guided/test_guided_wildcard_matching.py::TestWildcardMatching::test_wrapped_star PASSED [ 94%]
+tests_ai_guided/test_guided_wildcard_matching.py::TestWildcardMatching::test_question_marks PASSED [ 95%]
+tests_ai_guided/test_guided_wildcard_matching.py::TestWildcardMatching::test_star_question_mix PASSED [ 95%]
+tests_ai_guided/test_guided_wildcard_matching.py::TestWildcardMatching::test_mismatch_with_star PASSED [ 95%]
+tests_ai_guided/test_guided_wildcard_matching.py::TestWildcardMatching::test_mismatch_with_star_question PASSED [ 95%]
+tests_ai_guided/test_guided_wildcard_matching.py::TestWildcardMatching::test_complex_false PASSED [ 95%]
+tests_ai_guided/test_guided_wildcard_matching.py::TestWildcardMatching::test_complex_true PASSED [ 96%]
+tests_ai_guided/test_guided_wildcard_matching.py::TestWildcardMatching::test_single_star_match PASSED [ 96%]
+tests_ai_guided/test_guided_wildcard_pattern_matching.py::test_match_star_pattern PASSED [ 96%]
+tests_ai_guided/test_guided_wildcard_pattern_matching.py::test_match_invalid_star_start PASSED [ 96%]
+tests_ai_guided/test_guided_wildcard_pattern_matching.py::test_match_length_mismatch PASSED [ 97%]
+tests_ai_guided/test_guided_wildcard_pattern_matching.py::test_match_dot_wildcard PASSED [ 97%]
+tests_ai_guided/test_guided_wildcard_pattern_matching.py::test_match_partial_star PASSED [ 97%]
+tests_ai_guided/test_guided_wildcard_pattern_matching.py::test_match_global_wildcard PASSED [ 97%]
+tests_ai_guided/test_guided_wildcard_pattern_matching.py::test_match_char_mismatch PASSED [ 97%]
+tests_ai_guided/test_guided_wildcard_pattern_matching.py::test_match_empty_string_pattern_chars PASSED [ 98%]
+tests_ai_guided/test_guided_wildcard_pattern_matching.py::test_match_char_empty_pattern PASSED [ 98%]
+tests_ai_guided/test_guided_wildcard_pattern_matching.py::test_match_both_empty PASSED [ 98%]
+tests_ai_guided/test_guided_word_occurrence.py::test_word_occurrence_complex_string PASSED [ 98%]
+tests_ai_guided/test_guided_word_occurrence.py::test_word_occurrence_multiple_spaces PASSED [ 98%]
+tests_ai_guided/test_guided_word_patterns.py::test_basic_word_patterns PASSED [ 99%]
+tests_ai_guided/test_guided_word_patterns.py::test_case_insensitivity PASSED [ 99%]
+tests_ai_guided/test_guided_word_patterns.py::test_repeated_characters PASSED [ 99%]
+tests_ai_guided/test_guided_word_patterns.py::test_empty_string PASSED   [ 99%]
+tests_ai_guided/test_guided_word_patterns.py::test_non_alphabetical_characters PASSED [100%]
+
+=================================== FAILURES ===================================
+_________________________________ test_line_57 _________________________________
+
+    def test_line_57():
+        string = "aabbcc"
+        expected_sorted_string = "aaabbbccc"
+>       assert counting_sort_string(string) == expected_sorted_string
+E       AssertionError: assert 'aabbcc' == 'aaabbbccc'
+E         
+E         - aaabbbccc
+E         ? -    -  -
+E         + aabbcc
+
+tests_ai_guided/test_guided_counting_sort.py:11: AssertionError
+_________________________________ test_line_59 _________________________________
+
+    def test_line_59():
+        collection = [1, 2, 3]
+>       user_input = input("Enter numbers separated by a comma:\n").strip()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests_ai_guided/test_guided_counting_sort.py:15: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <_pytest.capture.DontReadFromInput object at 0x105ba33e0>, size = -1
+
+    def read(self, size: int = -1) -> str:
+>       raise OSError(
+            "pytest: reading from stdin while output is captured!  Consider using `-s`."
+        )
+E       OSError: pytest: reading from stdin while output is captured!  Consider using `-s`.
+
+../../../../miniconda3/lib/python3.12/site-packages/_pytest/capture.py:229: OSError
+----------------------------- Captured stdout call -----------------------------
+Enter numbers separated by a comma:
+___________________ TestDoubleLinearSearch.test_range_search ___________________
+
+self = <test_guided_double_linear_search_recursion.TestDoubleLinearSearch object at 0x106d6f920>
+
+    def test_range_search(self):
+>       assert double_linear_search([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 5) == 4
+E       assert 5 == 4
+E        +  where 5 = double_linear_search([0, 1, 2, 3, 4, 5, ...], 5)
+
+tests_ai_guided/test_guided_double_linear_search_recursion.py:6: AssertionError
+_________________ TestDoubleLinearSearch.test_not_found_middle _________________
+
+self = <test_guided_double_linear_search_recursion.TestDoubleLinearSearch object at 0x106d6fd70>
+
+    def test_not_found_middle(self):
+>       assert double_linear_search([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 6) == -1
+E       assert 6 == -1
+E        +  where 6 = double_linear_search([0, 1, 2, 3, 4, 5, ...], 6)
+
+tests_ai_guided/test_guided_double_linear_search_recursion.py:15: AssertionError
+________________________ test_FileSplitter_write_block _________________________
+
+    def test_FileSplitter_write_block():
+        splitter = FileSplitter("testfile")
+        lines = ["line1", "line2"]
+        block_number = 0
+>       splitter.write_block(lines, block_number)
+
+tests_ai_guided/test_guided_external_sort.py:7: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <src.external_sort.FileSplitter object at 0x10788a9c0>
+data = ['line1', 'line2'], block_number = 0
+
+    def write_block(self, data, block_number):
+        filename = self.BLOCK_FILENAME_FORMAT.format(block_number)
+        with open(filename, "w") as file:
+>           file.write(data)
+E           TypeError: write() argument must be str, not list
+
+src/external_sort.py:20: TypeError
+____________________ test_FileSplitter_get_block_filenames _____________________
+
+    def test_FileSplitter_get_block_filenames():
+        filename = "testfile"
+        with open(filename, "w") as f: pass
+        splitter = FileSplitter(filename)
+        lines = ["line1"]
+        block_number = 0
+    
+>       assert splitter.write_block("".join(lines), block0) == ("line1\n", 0)
+                                                    ^^^^^^
+E       NameError: name 'block0' is not defined
+
+tests_ai_guided/test_guided_external_sort.py:23: NameError
+___________________________ test_FilesArray_refresh ____________________________
+
+    def test_FilesArray_refresh():
+        files = FilesArray([open("testfile", 'w'), open("emptyfile", 'w')])
+>       assert not files.refresh() and len(files.buffers[0]) > ""
+                   ^^^^^^^^^^^^^^^
+
+tests_ai_guided/test_guided_external_sort.py:34: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <src.external_sort.FilesArray object at 0x1079b49e0>
+
+    def refresh(self):
+        for i in range(self.num_buffers):
+            if self.buffers[i] is None and i not in self.empty:
+>               self.buffers[i] = self.files[i].readline()
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+E               io.UnsupportedOperation: not readable
+
+src/external_sort.py:74: UnsupportedOperation
+_____________________ test_FileMerger_merge_single_blocks ______________________
+
+    def test_FileMerger_merge_single_blocks():
+        merger = FileMerger(NWayMerge())
+        filenames = ["file1", "file2"]
+        buffer_size = 5
+        filename = "_".join(filenames) + ".out"
+    
+>       files[0].write("line1\n")
+        ^^^^^
+E       NameError: name 'files' is not defined
+
+tests_ai_guided/test_guided_external_sort.py:42: NameError
+______________________________ test_ExternalSort _______________________________
+
+    def test_ExternalSort():
+        sorter = ExternalSort(6) # block size is set to ensure we can create enough blocks. For the purpose of this example, let's assume that our mock data will fit into a single memory buffer with some extra room for file operations and error handling within FileSplitter class methods in real tests but not too large as it might cause timeout or resource exhaustion during testing (real-world scenario).
+>       sorter.sort("testfile") # Assuming "testfile" is already created by the test environment setup before running this specific test, mimicking file sorting operation with no key provided to use internal Python sort order which should hit line 24 in src/external_sort.py under normal circumstances when external memory blocks are split and sorted (mocked).
+        ^^^^^^^^^^^^^^^^^^^^^^^
+
+tests_ai_guided/test_guided_external_sort.py:55: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/external_sort.py:120: in sort
+    merger.merge(splitter.get_block_filenames(), filename + ".out", buffer_size)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <src.external_sort.FileMerger object at 0x1079b73e0>, filenames = []
+outfilename = 'testfile.out', buffer_size = 3.0
+
+    def merge(self, filenames, outfilename, buffer_size):
+        buffers = FilesArray(self.get_file_handles(filenames, buffer_size))
+>       with open(outfilename, "w", buffer_size) as outfile:
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: 'float' object cannot be interpreted as an integer
+
+src/external_sort.py:95: TypeError
+______________________________ test_fib_standard _______________________________
+
+    def test_fib_standard():
+        assert list(fib_iterative_yield(5)) == [0, 1, 1, 2, 3, 5]
+>       assert fib_recursive(10) == 55
+E       assert [0, 1, 1, 2, 3, 5, ...] == 55
+E        +  where [0, 1, 1, 2, 3, 5, ...] = fib_recursive(10)
+
+tests_ai_guided/test_guided_fibonacci.py:6: AssertionError
+_________________________ test_merge_insertion_single __________________________
+
+    def test_merge_insertion_single():
+        # Input to hit lines [24] and [27]
+        input_data = [99]
+    
+>       assert list(insertion_sort(input0[:])) == [99], "Test should pass"  # Line [28] is not in the target range but needed for correctness.
+                                   ^^^^^^
+E       NameError: name 'input0' is not defined
+
+tests_ai_guided/test_guided_insertion_sort.py:14: NameError
+_____________________ test_invalid_local_and_domain_chars ______________________
+
+    def test_invalid_local_and_domain_chars():
+        # Rules (3) and (5): Character validation
+>       assert is_valid_email_address("a(c)d@example.com") is False
+E       AssertionError: assert True is False
+E        +  where True = is_valid_email_address('a(c)d@example.com')
+
+tests_ai_guided/test_guided_is_valid_email_address.py:16: AssertionError
+________________ TestJumpSearch.test_not_found_at_start_and_end ________________
+
+self = <test_guided_jump_search.TestJumpSearch object at 0x1076540b0>
+
+    def test_not_found_at_start_and_end(self): # Hitting line [43]
+        arr = list("zebra") + ["cat"] * 6  # Arr size of 12 to hit the sqrt calculation and block jumping logic in lines [50], [51]
+>       assert jumps.jump_search(arr, "dog") == -1
+               ^^^^^
+E       NameError: name 'jumps' is not defined
+
+tests_ai_guided/test_guided_jump_search.py:14: NameError
+_____________ TestJumpSearch.test_found_in_middle_of_sorted_array ______________
+
+self = <test_guided_jump_search.TestJumpSearch object at 0x1076543b0>
+
+    def test_found_in_middle_of_sorted_array(self): # Hitting line [43] with a specific item to find at index 6 (line[52])
+        arr = list("abcdefghijklmnopqrstuvwxyz") + ["cat"] * 10  # Arr size of 39, hitting the sqrt calculation and block jumping logic in lines [50], [51]
+>       assert jump_search(arr, "k") == 26
+E       AssertionError: assert 10 == 26
+E        +  where 10 = jump_search(['a', 'b', 'c', 'd', 'e', 'f', ...], 'k')
+
+tests_ai_guided/test_guided_jump_search.py:22: AssertionError
+_________________ TestJumpSearch.test_found_negative_at_start __________________
+
+self = <test_guided_jump_search.TestJumpSearch object at 0x107654530>
+
+    def test_found_negative_at_start(self): # Hitting line [43] with negative number at start of array (line[50])
+        arr = list("banana") + ["cat"] * -18   # Arr size to hit the sqrt calculation and block jumping logic in lines [50], [51]
+>       assert jump_search(arr, "a") == 2
+E       AssertionError: assert -1 == 2
+E        +  where -1 = jump_search(['b', 'a', 'n', 'a', 'n', 'a'], 'a')
+
+tests_ai_guided/test_guided_jump_search.py:26: AssertionError
+_____________________ test_case_within_matrix_chain[dims0] _____________________
+
+dims = [40, 20, 30, 10, 30]
+
+    @pytest.mark.parametrize("dims", [[40, 20, 30, 10, 30]])
+    def test_case_within_matrix_chain(dims):
+        with elapsed_time("Testing matrix chain within"):
+>           assert matrix_chain_order(dims) == (67 + len(str(matrix_chain_multiply(list(range(1, 251))))))
+                                                             ^^^^^^^^^^^^^^^^^^^^^
+E           NameError: name 'matrix_chain_multiply' is not defined
+
+tests_ai_guided/test_guided_matrix_chain_multiplication.py:7: NameError
+__________________ test_case_single_matrices[small_matrices0] __________________
+
+small_matrices = [10]
+
+    @pytest.mark.parametrize("small_matrices", [[10], [19]])
+    def test_case_single_matrices(small_matrices):
+        with elapsed_time("Testing single matrix multiplication"):
+>           assert matrix_chain_order(small_matrices) == (63 + len(str(matrix_chain_multiply(list(range(1, 251))))))
+                                                                       ^^^^^^^^^^^^^^^^^^^^^
+E           NameError: name 'matrix_chain_multiply' is not defined
+
+tests_ai_guided/test_guided_matrix_chain_multiplication.py:12: NameError
+__________________ test_case_single_matrices[small_matrices1] __________________
+
+small_matrices = [19]
+
+    @pytest.mark.parametrize("small_matrices", [[10], [19]])
+    def test_case_single_matrices(small_matrices):
+        with elapsed_time("Testing single matrix multiplication"):
+>           assert matrix_chain_order(small_matrices) == (63 + len(str(matrix_chain_multiply(list(range(1, 251))))))
+                                                                       ^^^^^^^^^^^^^^^^^^^^^
+E           NameError: name 'matrix_chain_multiply' is not defined
+
+tests_ai_guided/test_guided_matrix_chain_multiplication.py:12: NameError
+__________________ test_case_pair_of_matrices[two_matrices0] ___________________
+
+two_matrices = [40]
+
+    @pytest.mark.parametrize("two_matrices", [[40], [20]])
+    def test_case_pair_of_matrices(two_matrices):
+        with elapsed_time("Testing pair of matrices multiplication"):
+>           assert matrix_chain_order([two_matrices, two_matrices]) == (61 + len(str(matrix_chain_multiply(list(range(2*two_matrices, 40))))))
+                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^
+E           TypeError: 'list' object cannot be interpreted as an integer
+
+tests_ai_guided/test_guided_matrix_chain_multiplication.py:17: TypeError
+__________________ test_case_pair_of_matrices[two_matrices1] ___________________
+
+two_matrices = [20]
+
+    @pytest.mark.parametrize("two_matrices", [[40], [20]])
+    def test_case_pair_of_matrices(two_matrices):
+        with elapsed_time("Testing pair of matrices multiplication"):
+>           assert matrix_chain_order([two_matrices, two_matrices]) == (61 + len(str(matrix_chain_multiply(list(range(2*two_matrices, 40))))))
+                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^
+E           TypeError: 'list' object cannot be interpreted as an integer
+
+tests_ai_guided/test_guided_matrix_chain_multiplication.py:17: TypeError
+____________________ test_case_largest_range[large_range0] _____________________
+
+large_range = [1, 2, 3, 4, 5, 6, ...]
+
+    @pytest.mark.parametrize("large_range", [[i for i in range(1, 251)]])
+    def test_case_largest_range(large_range):
+        with elapsed_time("Testing largest matrix chain multiplication"):
+>           assert matrix_chain_order(large_range) == (70 + len(str(matrix_chain_multiply([i for i in range(1, 251)]))))
+                                                                    ^^^^^^^^^^^^^^^^^^^^^
+E           NameError: name 'matrix_chain_multiply' is not defined
+
+tests_ai_guided/test_guided_matrix_chain_multiplication.py:22: NameError
+________________________________ test_line_163 _________________________________
+
+    def test_line_163():
+        unsorted = [2, 0, -2, 2]
+        expected = [0, 2, 2, -2]
+>       assert merge_insertion_sort(unsorted) == expected
+E       AssertionError: assert [-2, 0, 2, 2] == [0, 2, 2, -2]
+E         
+E         At index 0 diff: -2 != 0
+E         
+E         Full diff:
+E           [
+E         +     -2,
+E               0,...
+E         
+E         ...Full output truncated (4 lines hidden), use '-vv' to show
+
+tests_ai_guided/test_guided_merge_insertion_sort.py:14: AssertionError
+________________________________ test_line_171 _________________________________
+
+    def test_line_171():
+        unsorted = [-5, 34, 67, 99]
+        sorted_list = merge_insertion_sort(unsorted[:])
+        result = [i for i in sorted_list if not (i == -5 or i == 34)] + [-5, 34, 99]
+>       assert list(result) == [2, 0, 67, -5, 34, 99]
+E       AssertionError: assert [67, 99, -5, 34, 99] == [2, 0, 67, -5, 34, 99]
+E         
+E         At index 0 diff: 67 != 2
+E         Right contains one more item: 99
+E         
+E         Full diff:
+E           [
+E         -     2,...
+E         
+E         ...Full output truncated (7 lines hidden), use '-vv' to show
+
+tests_ai_guided/test_guided_merge_insertion_sort.py:20: AssertionError
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.12.8-final-0 _______________
+
+Name                                              Stmts   Miss  Cover   Missing
+-------------------------------------------------------------------------------
+src/abs.py                                           33     10    70%   42, 50-57, 61-62
+src/alternative_string_arrange.py                    13      1    92%   20
+src/area_under_curve.py                              22      8    64%   37-45
+src/average_mean.py                                   5      0   100%
+src/barcode_validator.py                             24      5    79%   43, 49-54
+src/bead_sort.py                                     12      2    83%   20-21
+src/binary_insertion_sort.py                         23      7    70%   40-46
+src/binary_search.py                                116     83    28%   34-44, 53, 62, 72, 94-99, 106-152, 160-174, 181-193, 205-229
+src/binary_to_decimal.py                             13      0   100%
+src/bitap_string_match.py                            18      0   100%
+src/bitonic_sort.py                                  26      8    69%   53-62
+src/bogo_sort.py                                     14      3    79%   36-38
+src/boyer_moore_search.py                            23      1    96%   44
+src/bubble_sort.py                                   34     13    62%   35-56
+src/bucket_sort.py                                   13      1    92%   38
+src/capitalize.py                                     4      0   100%
+src/check_anagrams.py                                18      5    72%   22, 37-41
+src/circle_sort.py                                   30      3    90%   65-67
+src/cocktail_shaker_sort.py                          23      4    83%   36, 45-47
+src/comb_sort.py                                     19      3    84%   50-52
+src/count_vowels.py                                   5      0   100%
+src/counting_sort.py                                 24      4    83%   57-61
+src/credit_card_validator.py                         33      4    88%   58-59, 62-63
+src/cycle_sort.py                                    25      4    84%   22, 32, 40-41
+src/double_linear_search.py                          13      1    92%   25
+src/double_linear_search_recursion.py                 9      0   100%
+src/double_sort.py                                   14      3    79%   32-34
+src/exchange_sort.py                                 11      3    73%   15-17
+src/exponential_search.py                            33     10    70%   27, 29, 54, 71-78
+src/external_sort.py                                100     34    66%   21, 35-41, 44, 67, 76-80, 83-86, 96-98, 104, 122, 129-136, 140-150, 154
+src/factorial.py                                     18      4    78%   15, 28, 36-37
+src/fibonacci.py                                     99     67    32%   30-37, 46, 59-66, 92, 108-121, 129-143, 152-158, 176-185, 195-200, 205-212
+src/greatest_common_divisor.py                       17      9    47%   33-43, 47
+src/heap_sort.py                                     24      4    83%   39-42
+src/insertion_sort.py                                16      3    81%   44-46
+src/interpolation_search.py                          43     18    58%   20, 33-42, 57, 70-78
+src/intro_sort.py                                    69     44    36%   25-37, 42-51, 58-67, 72-83, 100-106, 112-114
+src/is_isogram.py                                     9      3    67%   19-22
+src/is_palindrome.py                                 70     23    67%   25, 60-87, 103, 117, 121, 123
+src/is_valid_email_address.py                        24      7    71%   88, 96, 100, 108-111
+src/iterating_through_submasks.py                    10      0   100%
+src/iterative_merge_sort.py                          31      5    84%   59-64
+src/jump_search.py                                   30      8    73%   43, 50-58
+src/largest_divisible_subset.py                      27      2    93%   52-53
+src/linear_search.py                                 23      9    61%   43, 47, 52-60
+src/linked_queue.py                                  42      3    93%   15, 43, 80
+src/longest_common_subsequence.py                    30      6    80%   52-58
+src/longest_increasing_subsequence.py                22      0   100%
+src/longest_increasing_subsequence_iterative.py      17      0   100%
+src/matrix_chain_multiplication.py                   37     21    43%   60-77, 107, 112-119
+src/matrix_chain_order.py                            31     12    61%   39-45, 54-60, 64
+src/max_subarray_sum.py                              13      2    85%   38-39
+src/median_of_medians.py                             38      2    95%   50, 65
+src/merge_insertion_sort.py                          65      3    95%   171-173
+src/merge_sort.py                                    20      7    65%   44-50
+src/minimum_cost_path.py                             10      0   100%
+src/minimum_size_subarray_sum.py                     18      1    94%   14
+src/minimum_squares_to_represent_a_number.py         19      0   100%
+src/msd_radix_sort.py                                52      4    92%   59, 62, 87-88
+src/naive_string_search.py                           15      2    87%   28-29
+src/natural_sort.py                                   6      0   100%
+src/odd_even_sort.py                                 19      5    74%   31-36
+src/odd_even_transposition_single_threaded.py        10      2    80%   23-24
+src/palindrome.py                                    40     14    65%   74-78, 82-95
+src/pancake_sort.py                                  12      3    75%   27-29
+src/patience_sort.py                                 25      4    84%   28, 50-52
+src/pigeon_sort.py                                   22      3    86%   50-52
+src/prime_numbers.py                                 38      9    76%   58-63, 67-70
+src/quick_sort.py                                    14      3    79%   37-41
+src/radix_sort.py                                    17      0   100%
+src/range_sum_query.py                               13      0   100%
+src/recursive_insertion_sort.py                      16      4    75%   41-44
+src/recursive_mergesort_array.py                     29      0   100%
+src/recursive_quick_sort.py                           4      0   100%
+src/regex_match.py                                   27      0   100%
+src/remove_duplicate.py                               2      0   100%
+src/reverse_letters.py                                4      1    75%   12
+src/reverse_words.py                                  2      0   100%
+src/selection_sort.py                                15      4    73%   19-22
+src/sentinel_linear_search.py                        18      8    56%   33-42
+src/shell_sort.py                                    16      3    81%   27-29
+src/shrink_shell_sort.py                             13      0   100%
+src/slowsort.py                                      14      0   100%
+src/snake_case_to_camel_pascal_case.py               13      0   100%
+src/split.py                                         10      0   100%
+src/square_root.py                                   20      1    95%   40
+src/stack.py                                         73     41    44%   30, 33, 62, 70, 90, 97-139, 143
+src/stalin_sort.py                                    6      0   100%
+src/strand_sort.py                                   25      3    88%   34, 41-42
+src/temperature_conversions.py                       32     13    59%   33, 44, 54, 64, 75, 83, 91, 99, 107, 115, 123, 131, 147
+src/ternary_search.py                                53     34    36%   42-58, 69-82, 90-100
+src/tree_sort.py                                     34      1    97%   54
+src/upper.py                                          2      0   100%
+src/vigenere_cipher.py                               38     11    71%   5-17
+src/wave_string.py                                    2      0   100%
+src/wiggle_sort.py                                   12      6    50%   25-30
+src/wildcard_matching.py                             15      1    93%   41
+src/wildcard_pattern_matching.py                     27      5    81%   82-89
+src/word_occurrence.py                                9      2    78%   15-16
+src/word_patterns.py                                 27     15    44%   20-39
+-------------------------------------------------------------------------------
+TOTAL                                              2463    685    72%
+=========================== short test summary info ============================
+FAILED tests_ai_guided/test_guided_counting_sort.py::test_line_57 - Assertion...
+FAILED tests_ai_guided/test_guided_counting_sort.py::test_line_59 - OSError: ...
+FAILED tests_ai_guided/test_guided_double_linear_search_recursion.py::TestDoubleLinearSearch::test_range_search
+FAILED tests_ai_guided/test_guided_double_linear_search_recursion.py::TestDoubleLinearSearch::test_not_found_middle
+FAILED tests_ai_guided/test_guided_external_sort.py::test_FileSplitter_write_block
+FAILED tests_ai_guided/test_guided_external_sort.py::test_FileSplitter_get_block_filenames
+FAILED tests_ai_guided/test_guided_external_sort.py::test_FilesArray_refresh
+FAILED tests_ai_guided/test_guided_external_sort.py::test_FileMerger_merge_single_blocks
+FAILED tests_ai_guided/test_guided_external_sort.py::test_ExternalSort - Type...
+FAILED tests_ai_guided/test_guided_fibonacci.py::test_fib_standard - assert [...
+FAILED tests_ai_guided/test_guided_insertion_sort.py::test_merge_insertion_single
+FAILED tests_ai_guided/test_guided_is_valid_email_address.py::test_invalid_local_and_domain_chars
+FAILED tests_ai_guided/test_guided_jump_search.py::TestJumpSearch::test_not_found_at_start_and_end
+FAILED tests_ai_guided/test_guided_jump_search.py::TestJumpSearch::test_found_in_middle_of_sorted_array
+FAILED tests_ai_guided/test_guided_jump_search.py::TestJumpSearch::test_found_negative_at_start
+FAILED tests_ai_guided/test_guided_matrix_chain_multiplication.py::test_case_within_matrix_chain[dims0]
+FAILED tests_ai_guided/test_guided_matrix_chain_multiplication.py::test_case_single_matrices[small_matrices0]
+FAILED tests_ai_guided/test_guided_matrix_chain_multiplication.py::test_case_single_matrices[small_matrices1]
+FAILED tests_ai_guided/test_guided_matrix_chain_multiplication.py::test_case_pair_of_matrices[two_matrices0]
+FAILED tests_ai_guided/test_guided_matrix_chain_multiplication.py::test_case_pair_of_matrices[two_matrices1]
+FAILED tests_ai_guided/test_guided_matrix_chain_multiplication.py::test_case_largest_range[large_range0]
+FAILED tests_ai_guided/test_guided_merge_insertion_sort.py::test_line_163 - A...
+FAILED tests_ai_guided/test_guided_merge_insertion_sort.py::test_line_171 - A...
+======================== 23 failed, 451 passed in 1.70s ========================
